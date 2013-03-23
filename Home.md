@@ -9,6 +9,6 @@ We like to have a website that
 * is pleasant to visit and easy to use with different devices,
 * is inviting to use for editors.
 
-Therefore we set out to create a new website, initially with roughly the same [functions](./Functions) as the current site. The website uses the [Drupal](http://drupal.org/) content management system. This choice is based on [prototyping work](http://lists.accu.org/mailman/private/accu-website/2011-October/000010.html) done by [Hubert Matthews](http://www.linkedin.com/pub/hubert-matthews/0/16/b19) in 2011. Probably the most daunting task is to make the membership system work in the new setting.
+Therefore we set out to create a new website, initially with roughly the same [[functions]] as the current site. The website uses the [Drupal](http://drupal.org/) content management system. This choice is based on [prototyping work](http://lists.accu.org/mailman/private/accu-website/2011-October/000010.html) done by [Hubert Matthews](http://www.linkedin.com/pub/hubert-matthews/0/16/b19) in 2011. Probably the most daunting task is to make the membership system work in the new setting.
 
-There are various [stakeholders](./Stakeholders) in this project, such as ACCU members and the ACCU committee. Related to using the website, there are several [user roles](./UserRoles), such as unauthenticated user and conference editor.
+There are various [[stakeholders]] in this project, such as ACCU members and the ACCU committee. Related to using the website, there are several [[user roles]], such as unauthenticated user and conference editor.
