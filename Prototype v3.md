@@ -1,7 +1,7 @@
 Grow a website prototype
 ========================
 
-We're fortunate, that Tim Pushman already had a Drupal 7 installation handy as the result of Hubert Matthews prototyping work done in 2011. It's now accessible under <http://prototype.accu.org/> '
+We're fortunate, that Tim Pushman already had a Drupal 7 installation handy as the result of Hubert Matthews prototyping work done in 2011. It's now accessible under <http://prototype.accu.org/>.
 
 This offers a great way to gain several insights into crafting a new website:
 * What do -possibly new- visitors face when they visit website: the look and feel?
@@ -11,4 +11,4 @@ This offers a great way to gain several insights into crafting a new website:
 
 Being a prototype, we don't have to feel held back because "things must be right". We're here to gain insights.
 
-There are many possible paths through the many subjects to , this is just is the one I choose.
+There are many possible paths through the many subjects to work on, this is just is the one I choose.
