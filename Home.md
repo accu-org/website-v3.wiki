@@ -12,3 +12,7 @@ We like to have a website that
 Therefore we set out to create a new website, initially with roughly the same [[functions]] as the current site. The website uses the [Drupal](http://drupal.org/) content management system. This choice is based on [prototyping work](http://lists.accu.org/mailman/private/accu-website/2011-October/000010.html) done by [Hubert Matthews](http://www.linkedin.com/pub/hubert-matthews/0/16/b19) in 2011. In July 2012 Mick Brooks wrote some [notes](https://github.com/JustATrick/accu-website) on the new website. Probably the most daunting task is to make the membership system work in the new setting.
 
 There are various [[stakeholders]] in this project, such as ACCU members and the ACCU committee. Related to using the website, there are several [[user roles]], such as unauthenticated user and conference editor.
+
+***
+
+While writing this page, I also got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
