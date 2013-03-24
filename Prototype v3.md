@@ -11,4 +11,14 @@ This offers a great way to gain several insights into crafting a new website:
 
 Being a prototype, we don't have to feel held back because "things must be right". We're here to gain insights.
 
-There are many possible paths through the many subjects to work on, this is just is the one happen to be chosen.
+There are many possible paths through the many subjects to work on, this just happens to the one chosen.
+
+Theme
+-----
+I like to start by changing the theme to something that:
+* makes it easier to imagine we're visiting a real website,
+* lets us experience a responsive design.
+
+Note that this does't have to be indicative for the website's eventual theme.
+
+The theme is [Premium Responsive](http://drupal.org/project/responsive).
