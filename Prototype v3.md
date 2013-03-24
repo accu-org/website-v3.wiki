@@ -11,10 +11,14 @@ This offers a great way to gain several insights into crafting a new website:
 
 Being a prototype, we don't have to feel held back because "things must be right". We're here to gain insights.
 
-There are many possible paths through the many subjects to work on, this just happens to the one chosen.
+There are many possible paths through the many subjects to work on, this just happens to be the one chosen.
+
+Note: Administrative changes to the site configuration such as folder permissions are collected at the [bottom](#Administrative changes).
 
 Theme
 -----
+24 March 2013
+
 I like to start by changing the theme to something that:
 * makes it easier to imagine we're visiting a real website,
 * lets us experience a responsive design.
@@ -22,3 +26,13 @@ I like to start by changing the theme to something that:
 Note that this does't have to be indicative for the website's eventual theme.
 
 The theme is [Premium Responsive](http://drupal.org/project/responsive).
+
+>Home » Administration » Appearance: Install new theme
+>
+>Install from a URL: http://ftp.drupal.org/files/projects/responsive-7.x-1.6.tar.gz
+
+
+Administrative changes
+----------------------
+
+* 24 March 2013 - Make folder `sites/default/files` writable; make file `sites/default/settings.php` non-writable.
