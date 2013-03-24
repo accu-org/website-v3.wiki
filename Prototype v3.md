@@ -1,11 +1,11 @@
 Grow a website prototype
 ========================
 
-We're fortunate, that Tim Pushman already had a Drupal 7 installation handy as the result of Hubert Matthews prototyping wotk done in 2011. It's now accessible under <http://prototype.accu.org/> '
+We're fortunate, that Tim Pushman already had a Drupal 7 installation handy as the result of Hubert Matthews prototyping work done in 2011. It's now accessible under <http://prototype.accu.org/> '
 
 This offers a great way to gain several insights into crafting a new website:
 * What do -possibly new- visitors face when they visit website: the look and feel?
-* How is the information origanised?
+* How is the information organised?
 * How can we configure Drupal to do want we want: the techniques?
 * more?
 
