@@ -15,6 +15,7 @@ There are many possible paths through the many subjects to work on, this just ha
 
 Note: Administrative changes to the site configuration such as folder permissions are collected at the bottom.
 
+
 Theme
 -----
 24 March 2013
@@ -36,7 +37,7 @@ However this is not how we'll go about. Instead we'll use SSH access and [drush]
 Install Premium Responsive theme:
 
 ```Bash
-$ drush dl responsive
+$ drush pm-download responsive
 Project responsive (7.x-1.6) downloaded to                                               [success]
 ./sites/all/themes/responsive.
 ```
@@ -57,6 +58,8 @@ The following extensions will be disabled: bartik
 Do you really want to continue? (y/n): y
 bartik was disabled successfully.                                                        [ok]
 ```
+
+Via the Appearance, Settings screen of the default theme, uncheck `site slogan`, uncheck `Use the default logo` and upload a rough version of the slightly changed ACCU logo. Enter `https://twitter.com/accu2013` for Twitter social icon and ACCU info for LinkedIn, clear the other fields for social icons.
 
 
 Administrative changes
