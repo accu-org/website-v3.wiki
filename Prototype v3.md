@@ -27,12 +27,14 @@ Note that this does't have to be indicative for the website's eventual theme.
 
 The theme is [Premium Responsive](http://drupal.org/project/responsive).
 
->Home » Administration » Appearance: Install new theme
+>Home ï¿½ Administration ï¿½ Appearance: Install new theme
 >
 >Install from a URL: http://ftp.drupal.org/files/projects/responsive-7.x-1.6.tar.gz
 
+However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to configure the site.
 
 Administrative changes
 ----------------------
 
 * 24 March 2013 - Make folder `sites/default/files` writable; make file `sites/default/settings.php` non-writable.
+* 25 March 2013 - Got SSH access to the server, to use [drush](http://drush.ws/) for configuring.
