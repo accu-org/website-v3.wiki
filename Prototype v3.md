@@ -13,7 +13,7 @@ Being a prototype, we don't have to feel held back because "things must be right
 
 There are many possible paths through the many subjects to work on, this just happens to be the one chosen.
 
-Note: Administrative changes to the site configuration such as folder permissions are collected at the [bottom](#Administrative changes).
+Note: Administrative changes to the site configuration such as folder permissions are collected at the bottom.
 
 Theme
 -----
@@ -27,11 +27,37 @@ Note that this does't have to be indicative for the website's eventual theme.
 
 The theme is [Premium Responsive](http://drupal.org/project/responsive).
 
->Home ï¿½ Administration ï¿½ Appearance: Install new theme
+>Home » Administration » Appearance: Install new theme
 >
 >Install from a URL: http://ftp.drupal.org/files/projects/responsive-7.x-1.6.tar.gz
 
 However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to configure the site.
+
+Install Premium Responsive theme:
+
+```Bash
+$ drush dl responsive
+Project responsive (7.x-1.6) downloaded to                                               [success]
+./sites/all/themes/responsive.
+```
+
+And [make it the default](http://stackoverflow.com/questions/4727162/drush-command-to-change-theme-drupal):
+
+```Bash
+$ drush pm-enable --yes responsive
+The following extensions will be enabled: responsive
+Do you really want to continue? (y/n): y
+responsive was enabled successfully.                                                     [ok]
+
+$ drush vset theme_default responsive
+theme_default was set to "responsive".                                                   [success]
+
+$ drush pm-disable --yes bartik
+The following extensions will be disabled: bartik
+Do you really want to continue? (y/n): y
+bartik was disabled successfully.                                                        [ok]
+```
+
 
 Administrative changes
 ----------------------
