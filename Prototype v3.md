@@ -32,7 +32,7 @@ The theme is [Premium Responsive](http://drupal.org/project/responsive).
 >
 >Install from a URL: http://ftp.drupal.org/files/projects/responsive-7.x-1.6.tar.gz
 
-However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to configure the site.
+However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to configure the site. To use drush, cd to the root folder of the website, where the file `index.php` resides.
 
 Install Premium Responsive theme:
 
@@ -60,6 +60,10 @@ bartik was disabled successfully.                                               
 ```
 
 Via the Appearance, Settings screen of the default theme, uncheck `site slogan`, uncheck `Use the default logo` and upload a rough version of the slightly changed ACCU logo. Enter `https://twitter.com/accu2013` for Twitter social icon and ACCU info for LinkedIn, clear the other fields for social icons.
+
+
+Site structure
+--------------
 
 
 Administrative changes
