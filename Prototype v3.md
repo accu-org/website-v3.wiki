@@ -70,10 +70,11 @@ This subject appears in greater detail under [[site structure]].
 
 Via the Structure, Menus, main menu screen, add menu items Conferences, Journals, Book Reviews, Community, Membership and About. Initially let all refer to \<frontpage\>.
 
-Via the Appearance, Settings screen of the theme, set Slide Descriptions to:
-# Conferences
-# Journals
-# Community
+Via the Appearance, Settings screen of the theme, set `Slide Descriptions` to:
+
+1. Conferences
+1. Journals
+1. Mailing lists · Local groups · Study groups
 
 
 Administrative changes
