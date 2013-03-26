@@ -33,6 +33,8 @@ Aliases
 * accu.org/reviews - the Book review opening page and tag select and search facility.
 * accu.org/calendar - the (Google) Calendar of events.
 * accu.org/lists - the mailing lists page; restricted to accu-general and several others unless logged in.
+* accu.org/local - local groups, ACCU near you.
+* accu.org/study - Study groups.
 * accu.org/join - the page to join ACCU.
 * accu.org/renew - the page to renew ACCU membership.
 * accu.org/committee - the ACCU committee page.
