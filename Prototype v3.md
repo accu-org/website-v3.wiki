@@ -68,6 +68,13 @@ The information on the site revolves around the conferences, the C Vu and Overlo
 
 This subject appears in greater detail under [[site structure]].
 
+Via the Structure, Menus, main menu screen, add menu items Conferences, Journals, Book Reviews, Community, Membership and About. Initially let all refer to \<frontpage\>.
+
+Via the Appearance, Settings screen of the theme, set Slide Descriptions to:
+# Conferences
+# Journals
+# Community
+
 
 Administrative changes
 ----------------------
