@@ -70,11 +70,14 @@ This subject appears in greater detail under [[site structure]].
 
 Via the Structure, Menus, main menu screen, add menu items Conferences, Journals, Book Reviews, Community, Membership and About. Initially let all refer to \<frontpage\>.
 
+Via the Structure, Menus, main menu screen, add submenu items as found in [[site structure]]. Check `Show as expanded` on each main menu item that has children.
+
 Via the Appearance, Settings screen of the theme, set `Slide Descriptions` to:
 
 1. Conferences
 1. Journals
 1. Mailing lists · Local groups · Study groups
+
 
 
 Administrative changes
