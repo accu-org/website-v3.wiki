@@ -1,10 +1,46 @@
+The information on the site revolves around the conferences, the C Vu and Overload journals, book reviews and ACCU's community aspect that shows in the mailing lists, local groups and study groups.
 
-|Conferences  |Journals          |Book Reviews  |Community      |Membership              |About   |
-|-------------|------------------|--------------|---------------|------------------------|---------|
-|2013         |C Vu (restricted) |Review a Book | ACCU near You | Join                   | Contact |
-|> Schedules  |Overload          |              | Mailing lists | Renew                  ||
-|> Speakers   |                  |              | Study groups (restricted) | Committee  ||
-|> Sessions   |                  |              |               | Annual General Meeting ||
-|2012         |                  |              |               | Publications           ||
-|...          |                  |              |               | > ACCU Constitution    ||
-|             |                  |              |               | > Complaints Procedure ||
+Further, the ACCU, being an association, has members. With it comes membership and a system to become member and prolong being a member of ACCU. Some information on the website is only meant for members, so the site contains parts that only members can access, provided they logged in on the site.
+
+The menu must be short and clearly reflect the various themes of ACCU. To keep the menu clear and simple, member-only items do not appear until you are logged in. Thus avoiding the need to split the menu in member and non-member parts.
+
+
+Menu
+----
+
+|Conferences  |Journals          |Book Reviews  |Community     |Membership              |About   |
+|-------------|------------------|--------------|--------------|------------------------|---------|
+|2013         |C Vu (restricted) |Review a Book |Calendar      | Join                   | Contact |
+|> Schedules  |Overload          |              |ACCU near You | Renew                  ||
+|> Speakers   |                  |              |Mailing Lists | Committee              ||
+|> Sessions   |                  |              |Study Groups (restricted)   | Annual General Meeting ||
+|2012         |                  |              |              | Publications           ||
+|...          |                  |              |              | > ACCU Constitution    ||
+|             |                  |              |              | > Complaints Procedure ||
+
+
+
+Aliases
+-------
+* accu.org/conference - the current conference opening page.
+* accu.org/speakers - the current conference speakers page.
+* accu.org/schedule - the current conference schedule page.
+* accu.org/sessions - the current conference sessions page.
+* accu.org/cvu - the Overload opening page and some journals if logged in.
+* accu.org/overload - the C Vu opening page and some journals.
+* accu.org/reviews - the Book review opening page and tag select and search facility.
+* accu.org/calendar - the (Google) Calendar of events.
+* accu.org/lists - the mailing lists page; restricted to accu-general and several others unless logged in.
+* accu.org/join - the page to join ACCU.
+* accu.org/renew - the page to renew ACCU membership.
+* accu.org/committee - the ACCU committee page.
+* accu.org/agm - the Annual General Meeting page.
+* accu.org/constitution - the ACCU constitution.
+* accu.org/complaints - the ACCU complaints procedure.
+* accu.org/about - the ACCU about page.
+* accu.org/contact - the ACCU contact page, <info@accu.org>.
+
+
+Bottom menu
+-----------
+TBD

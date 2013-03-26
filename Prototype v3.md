@@ -64,6 +64,9 @@ Via the Appearance, Settings screen of the default theme, uncheck `site slogan`,
 
 Site structure
 --------------
+The information on the site revolves around the conferences, the C Vu and Overload journals, book reviews, ACCU's community aspect (mailing lists, local groups and study groups) and the ACCU membership.
+
+This subject appears in greater detail under [[site structure]].
 
 
 Administrative changes
