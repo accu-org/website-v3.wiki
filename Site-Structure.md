@@ -2,9 +2,9 @@ The information on the site revolves around the conferences, the C Vu and Overlo
 
 Further, the ACCU, being an association, has members. With it comes membership and a system to become member and prolong being a member of ACCU. Some information on the website is only meant for members, so the site contains parts that only members can access, provided they logged in on the site.
 
-The menu must be short and clearly reflect the various themes of ACCU. To keep the menu clear and simple, member-only items do not appear until you are logged in. Thus avoiding the need to split the menu in member and non-member parts (provided this is possible).
+The menu must be short and clearly reflect the various themes of ACCU. To keep the menu clear and simple, member-only items do not appear until you are logged in. Thus avoiding the need to split the menu in member and non-member parts (provided this is possible). For example, when selecting Journals > C Vu, general information about the C Vu journal is shown, but no C Vu issues as these are for members only.
 
-For example, when selecting Journals > C Vu, general information about the C Vu journal is shown, but no C Vu issues as these are for members only.
+Apart from the on-site information made available via the menu, we can also think of some outreach information such as a link to [Standard C++](http://isocpp.org) and [SyncNorwich](http://www.syncnorwich.com/) and links to events of interest, such as [Spring ISO C++ meeting](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3397.pdf), [Agile on the Beach](http://agileonthebeach.com/), [SyncConf](http://syncconf.com/).
 
 
 Menu
@@ -13,8 +13,8 @@ Menu
 |Conferences  |Journals          |Book Reviews  |Community     |Membership              |About   |
 |-------------|------------------|--------------|--------------|------------------------|---------|
 |2013         |C Vu (restricted) |Review a Book |Calendar      | Join                   | Contact |
-|> Schedules  |Overload          |              |ACCU near You | Renew                  ||
-|> Speakers   |                  |              |Mailing Lists | Committee              ||
+|> Schedules  |Overload          |              |Mailing Lists | Renew                  ||
+|> Speakers   |                  |              |Local Groups  | Committee              ||
 |> Sessions   |                  |              |Study Groups (restricted)   | Annual General Meeting ||
 |2012         |                  |              |              | Publications           ||
 |...          |                  |              |              | > ACCU Constitution    ||
