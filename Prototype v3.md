@@ -13,7 +13,13 @@ Being a prototype, we don't have to feel held back because "things must be right
 
 There are many possible paths through the many subjects to work on, this just happens to be the one chosen.
 
-Note: Administrative changes to the site configuration such as folder permissions are collected at the bottom.
+Note: Administrative changes to the site configuration such as folder permissions are collected at the [bottom](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes).
+
+Contents
+--------
+* [Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
+* [Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
+* [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
 
 
 Theme
