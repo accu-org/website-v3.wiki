@@ -10,15 +10,15 @@ Apart from the on-site information made available via the menu, we can also thin
 Menu
 ----
 
-|Conferences  |Journals          |Book Reviews  |Community     |Membership |About             |
-|-------------|------------------|--------------|--------------|-----------|------------------|
-|2013         |C Vu (restricted) |Review a Book |Calendar      |Join       |Contact           |
-|> Schedules  |Overload          |              |Mailing Lists |Renew      |Officers          |
-|> Speakers   |                  |              |Local Groups  |Change     |Committee Meetings|
-|> Sessions   |                  |              |Study Groups (restricted)||Annual Meetings   |
-|2012         |                  |              |              |           |Constitution      |
-|...          |                  |              |              |           |Policies          |
-|             |                  |              |              |           |                  |
+|Conferences     |Journals          |Book Reviews  |Community     |Membership  |About             |
+|----------------|------------------|--------------|--------------|------------|------------------|
+|Schedules 2013  |C Vu (restricted) |Review a Book |Calendar      |Join        |Contact           |
+|Speakers 2013   |Overload          |              |Mailing Lists |Renew       |Officers          |
+|Sessions 2013   |                  |              |Local Groups  |Change      |Committee Meetings|
+|Conference 2012 |                  |              |Study Groups (restricted)| |Annual Meetings   |
+|Conference 2011 |                  |              |              |            |Constitution      |
+|...             |                  |              |              |            |Policies          |
+|                |                  |              |              |            |                  |
 
 
 
