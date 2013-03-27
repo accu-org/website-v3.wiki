@@ -1,5 +1,10 @@
 We distinguish between the real-world user roles people can have and the user roles as used with the Drupal content management system. To keep things clear, the latter list is a somewhat shorted version of the list of real-world user roles.
 
+Contents
+--------
+[Real-world user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#real-world-user-roles)
+[Drupal user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#drupal-user-roles)
+
 
 Real-world user roles
 ---------------------
