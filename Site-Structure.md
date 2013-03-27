@@ -10,6 +10,9 @@ Contents
 --------
 * [Menu](https://github.com/accu-org/website-v3/wiki/Site-Structure#menu)
 * [Aliases](https://github.com/accu-org/website-v3/wiki/Site-Structure#aliases)
+* [Blocks](https://github.com/accu-org/website-v3/wiki/Site-Structure#blocks)
+* [Content types](https://github.com/accu-org/website-v3/wiki/Site-Structure#content-types)
+* [Taxonomy](https://github.com/accu-org/website-v3/wiki/Site-Structure#taxonomy)
 * [Bottom menu](https://github.com/accu-org/website-v3/wiki/Site-Structure#bottom-menu)
 
 
@@ -24,7 +27,6 @@ Menu
 |Conference 2012 |                  |              |Study Groups (restricted)| |Annual Meetings   |
 |Conference 2011 |                  |              |              |            |Constitution      |
 |...             |                  |              |              |            |Policies          |
-|                |                  |              |              |            |                  |
 
 
 
@@ -51,6 +53,19 @@ Aliases
 * accu.org/complaints - the ACCU complaints procedure.
 * accu.org/about - the ACCU about page.
 * accu.org/contact - the ACCU contact page, info at accu dot org.
+
+
+Blocks
+------
+
+
+Content types
+-------------
+
+
+Taxonomy
+--------
+
 
 
 Bottom menu
