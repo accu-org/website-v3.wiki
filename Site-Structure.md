@@ -10,15 +10,15 @@ Apart from the on-site information made available via the menu, we can also thin
 Menu
 ----
 
-|Conferences  |Journals          |Book Reviews  |Community     |Membership              |About   |
-|-------------|------------------|--------------|--------------|------------------------|---------|
-|2013         |C Vu (restricted) |Review a Book |Calendar      | Join                   | Contact |
-|> Schedules  |Overload          |              |Mailing Lists | Renew                  ||
-|> Speakers   |                  |              |Local Groups  | Committee              ||
-|> Sessions   |                  |              |Study Groups (restricted)   | Annual General Meeting ||
-|2012         |                  |              |              | Publications           ||
-|...          |                  |              |              | > ACCU Constitution    ||
-|             |                  |              |              | > Complaints Procedure ||
+|Conferences  |Journals          |Book Reviews  |Community     |Membership |About             |
+|-------------|------------------|--------------|--------------|-----------|------------------|
+|2013         |C Vu (restricted) |Review a Book |Calendar      |Join       |Contact           |
+|> Schedules  |Overload          |              |Mailing Lists |Renew      |Officers          |
+|> Speakers   |                  |              |Local Groups  |Change     |Committee Meetings|
+|> Sessions   |                  |              |Study Groups (restricted) |Annual Meetings   |
+|2012         |                  |              |              |           |Constitution      |
+|...          |                  |              |              |           |Policies          |
+|             |                  |              |              |           |                  |
 
 
 
@@ -37,12 +37,14 @@ Aliases
 * accu.org/study - Study groups.
 * accu.org/join - the page to join ACCU.
 * accu.org/renew - the page to renew ACCU membership.
-* accu.org/committee - the ACCU committee page.
-* accu.org/agm - the Annual General Meeting page.
+* accu.org/change - the page to change ACCU membership.
+* accu.org/officers - the ACCU committee officers.
+* accu.org/committee - the ACCU committee meetings.
+* accu.org/agm - the Annual General Meetings.
 * accu.org/constitution - the ACCU constitution.
 * accu.org/complaints - the ACCU complaints procedure.
 * accu.org/about - the ACCU about page.
-* accu.org/contact - the ACCU contact page, <info@accu.org>.
+* accu.org/contact - the ACCU contact page, info at accu dot org.
 
 
 Bottom menu
