@@ -15,7 +15,7 @@ Menu
 |2013         |C Vu (restricted) |Review a Book |Calendar      |Join       |Contact           |
 |> Schedules  |Overload          |              |Mailing Lists |Renew      |Officers          |
 |> Speakers   |                  |              |Local Groups  |Change     |Committee Meetings|
-|> Sessions   |                  |              |Study Groups (restricted) |Annual Meetings   |
+|> Sessions   |                  |              |Study Groups (restricted)||Annual Meetings   |
 |2012         |                  |              |              |           |Constitution      |
 |...          |                  |              |              |           |Policies          |
 |             |                  |              |              |           |                  |
