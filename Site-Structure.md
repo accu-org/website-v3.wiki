@@ -6,6 +6,12 @@ The menu must be short and clearly reflect the various themes of ACCU. To keep t
 
 Apart from the on-site information made available via the menu, we can also think of some outreach information such as a link to [Standard C++](http://isocpp.org) and [SyncNorwich](http://www.syncnorwich.com/) and links to events of interest, such as [Spring ISO C++ meeting](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2012/n3397.pdf), [Agile on the Beach](http://agileonthebeach.com/), [SyncConf](http://syncconf.com/).
 
+Contents
+--------
+* [Menu](https://github.com/accu-org/website-v3/wiki/Site-Structure#menu)
+* [Aliases](https://github.com/accu-org/website-v3/wiki/Site-Structure#aliases)
+* [Bottom menu](https://github.com/accu-org/website-v3/wiki/Site-Structure#bottom-menu)
+
 
 Menu
 ----
