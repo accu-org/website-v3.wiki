@@ -2,8 +2,8 @@ We distinguish between the real-world user roles people can have and the user ro
 
 Contents
 --------
-[Real-world user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#real-world-user-roles)
-[Drupal user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#drupal-user-roles)
+* [Real-world user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#real-world-user-roles)
+* [Drupal user roles](https://github.com/accu-org/website-v3/wiki/User-Roles#drupal-user-roles)
 
 
 Real-world user roles
