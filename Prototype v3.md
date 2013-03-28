@@ -19,6 +19,8 @@ Contents
 --------
 * [Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
 * [Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
+* [Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
+* [Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
 
 
@@ -86,6 +88,22 @@ Via the Appearance, Settings screen of the theme, set `Slide Descriptions` to:
 1. Journals
 1. Mailing lists · Local groups · Study groups
 
+
+Security
+--------
+[NTS-To be continued]
+
+One of the items on Mick Brooks' note "[ACCU Website. Notes on functionality for the accu-website](https://github.com/JustATrick/accu-website)" mentions that all usernames, passwords and subscription information (name + addresses etc.) are sent over HTTP in the clear. It would be possible to use HTTPS instead, however using a certificate is quite expensive (in the order of $250 - $600 per year). Using a self-signed certificate may confuse a visitor when the browser shows a dialog with a message such as "This certificate is not trusted...".
+
+[Securing your site](http://drupal.org/security/secure-configuration) is a section of the Drupal documentation.
+
+
+Backup and restore
+------------------
+[NTS-To be continued]
+
+* [Drupal. Backing up and migrating a site](http://drupal.org/node/679054)
+* [Dmytro Danylevskyi. Backup and restore Drupal sites with Drush](http://d.danylevskyi.com/node/1)
 
 
 Administrative changes
