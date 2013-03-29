@@ -21,10 +21,11 @@ A lively website needs care and feeding. The table below summarises what must be
 |Constitution  |S info  |yearly     |AC      |committee editor    |   ||
 |Policies      |S info  |yearly     |AC      |committee editor    |   |complaints procedure, privacy policy etc.|
 |Membership    |system  |need based |AC      |TBD                 |   |needs implementation|
+|- renew       |action  |yearly     |MS      |automated           |   |needs implementation|
 |Search        |system  |need based |n/a     |TBD                 |   |needs implementation|
 |Analytics-GA  |system  |need based |n/a     |TBD                 |   |needs implementation|
 |Analytics     |action  |yearly     |GA      |TBD                 |   |use to improve site |
 |Backup        |system  |need based |n/a     |TBD                 |   |needs implementation|
 |Backup        |action  |weekly     |n/a     |automated, script   |   |needs implementation|
 
-Legend: AC-ACCU Committee · AGM-Annual General Meeting · [AP](http://www.clearly-stated.co.uk/)-Alison Peck · CC-Conference Committee ·  D-Dynamic ·  GA-Google Analytics ·  RE-Review Editor · S-Static
+Legend: AC-ACCU Committee · AGM-Annual General Meeting · [AP](http://www.clearly-stated.co.uk/)-Alison Peck · CC-Conference Committee ·  D-Dynamic ·  GA-Google Analytics · MS-Membership System · RE-Review Editor · S-Static
