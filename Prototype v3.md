@@ -32,7 +32,7 @@ I like to start by changing the theme to something that:
 * makes it easier to imagine we're visiting a real website,
 * lets us experience a responsive design.
 
-Note that this does't have to be indicative for the website's eventual theme.
+Note that this does't have to be indicative for the website's eventual theme. That said, I think this (kind of) theme is well suited to present ACCU to new visitors.
 
 The theme is [Premium Responsive](http://drupal.org/project/responsive).
 
