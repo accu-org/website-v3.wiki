@@ -19,5 +19,5 @@ Some of the information is only available to members of ACCU, so the website mus
 
 While writing this page, I also got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
 
-When the its development is complete the new website enters the maintenance phase, in which new content is published, old content revised, proper functioning is safeguarded and changes are made based on knowledge of visitor behaviour. In short, [[there's a lot to do|Maintenance]].
+When its development is complete the new website enters the maintenance phase, in which new content is published, old content revised, proper functioning is safeguarded and changes are made based on knowledge of visitor behaviour. In short, [[there's a lot to do|Maintenance]].
 
