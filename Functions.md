@@ -5,6 +5,7 @@ Functions the website must provide for:
 * (news) articles,
 * conference pages with slides, video's,
 * access to C Vu (member-only) and Overload Journals,
+* bibliographies of C Vu and Overload articles (transfer from [here](http://www.eld.leidenuniv.nl/~moene/Home/projects/accu-bib/)),
 * a book reviews system,
 * study groups information,
 * local groups information,
