@@ -13,6 +13,11 @@ Therefore we set out to create a new website, initially with roughly the same [[
 
 There are various [[stakeholders]] in this project, such as ACCU members and the ACCU committee. Related to using the website, there are several [[user roles]], such as unauthenticated user and conference editor.
 
-***
+[[Content and presentation|Site-Structure]] must reflect ACCU's main themes of the yearly conference, the C Vu and Overload journals, the book reviews and the community aspect (calendar of events, mailing lists, local groups and study groups).
+
+Some of the information is only available to members of ACCU, so the website must provide differentiation in access based on membership, supported by the [[membership system]]. To [protect personal information](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security) it is advisable to secure access to the website. Note however that providing transparent (green bar) https access requires an expensive certificate at about $600 per year.
 
 While writing this page, I also got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
+
+When the its development is complete the new website enters the maintenance phase, in which new content is published, old content revised, proper functioning is safeguarded and changes are made based on knowledge of visitor behaviour. In short, [[there's a lot to do|Maintenance]].
+
