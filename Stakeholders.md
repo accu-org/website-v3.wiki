@@ -11,4 +11,4 @@
 * Web master
 * System manager
 * ---
-* [Standard C++](http::/isocpp.org)
+* [Standard C++](http://isocpp.org)
