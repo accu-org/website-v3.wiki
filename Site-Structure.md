@@ -21,7 +21,7 @@ Menu
 
 |Conferences     |Journals          |Book Reviews  |Community     |Membership  |About             |
 |----------------|------------------|--------------|--------------|------------|------------------|
-|Schedules 2013  |C Vu (restricted) |Review a Book |Calendar      |Join        |Contact           |
+|Schedules 2013  |C Vu (restricted) |Review a Book |Calendar      |Join        |Contact us        |
 |Speakers 2013   |Overload          |              |Mailing Lists |Renew       |Officers          |
 |Sessions 2013   |                  |              |Local Groups  |Change      |Committee Meetings|
 |Conference 2012 |                  |              |Study Groups (restricted)| |Annual Meetings   |
