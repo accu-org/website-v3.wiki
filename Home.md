@@ -15,7 +15,7 @@ There are various [[stakeholders]] in this project, such as ACCU members and the
 
 [[Content and presentation|Site-Structure]] must reflect ACCU's main themes of the yearly conference, the C Vu and Overload journals, the book reviews and the community aspect (calendar of events, mailing lists, local groups and study groups) and the fact that it is an association with members. Content and presentation must also be supportive to different kinds of visitors and different [[visitor usage scenarios|Visitor types and tasks]].
 
-Some of the information is only available to members of ACCU, so the website must provide differentiation in access based on membership, supported by the [[membership system]]. To [protect personal information](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security) it is advisable to secure access to the website. Note however that providing transparent (green bar) https access requires an expensive certificate at about $600 per year.
+Some of the information is only available to members of ACCU, so the website must provide differentiation in access based on membership, supported by the [[membership system]]. To [protect personal information](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security) it is advisable to secure access to the website. An SSL certificate for transparent [secure http](http://en.wikipedia.org/wiki/HTTP_Secure) access is circa £20-50 per year.
 
 While writing this page, I also got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
 
