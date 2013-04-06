@@ -2,7 +2,7 @@ Developing ACCU website, version 3.
 
 ACCU's [current website](http://accu.org/) was launched in 2006. The Website with membership system was developed by [Allan Kelly](http://www.allankelly.net/), [Tony Barrett-Powell](http://www.linkedin.com/pub/tony-barrett-powell/5/320/428), [Tim Pushman](https://github.com/jalal) of [Gnomedia](http://gnomedia.com/),  David Hodge and [Mick Brooks](https://github.com/JustATrick). A collection of reports about its creation can be found in this [message](http://lists.accu.org/mailman/private/accu-website/2013-March/000032.html) on the accu-website mailing list. There's also the note "[where we've been, where we're going](http://lists.accu.org/mailman/private/accu-website/2011-June/000000.html)" Tim wrote at the start of this list in June 2011.
 
-To date, the website [[looks dated|Screenshots v2]]. Further it uses the relatively little used [Xaraya](http://xaraya.com/) content management systems that is not very easy to administer and change when compared to more modern systems.
+To date, the website [[looks dated|Screenshots v2]]. Further it uses the relatively little used [Xaraya](http://xaraya.com/) content management system that is not very easy to administer and change when compared to more modern systems.
 
 We like to have a website that
 * clearly presents what ACCU is and what it offers,
