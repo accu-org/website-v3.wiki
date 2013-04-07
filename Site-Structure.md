@@ -13,20 +13,23 @@ Contents
 * [Blocks](https://github.com/accu-org/website-v3/wiki/Site-Structure#blocks)
 * [Content types](https://github.com/accu-org/website-v3/wiki/Site-Structure#content-types)
 * [Taxonomy](https://github.com/accu-org/website-v3/wiki/Site-Structure#taxonomy)
+* [Views](https://github.com/accu-org/website-v3/wiki/Site-Structure#views)
 * [Bottom menu](https://github.com/accu-org/website-v3/wiki/Site-Structure#bottom-menu)
 
 
 Menu
 ----
+[Working with Menus](http://drupal.org/documentation/modules/menu)
 
 |Conferences     |Journals          |Book Reviews  |Community     |Membership  |About             |
 |----------------|------------------|--------------|--------------|------------|------------------|
-|Schedules 2013  |C Vu (restricted) |Review a Book |Calendar      |Join        |Contact us        |
-|Speakers 2013   |Overload          |              |Mailing Lists |Renew       |Officers          |
-|Sessions 2013   |                  |              |Local Groups  |Change      |Committee Meetings|
-|Conference 2012 |                  |              |Study Groups (restricted)| |Annual Meetings   |
-|Conference 2011 |                  |              |              |            |Constitution      |
-|...             |                  |              |              |            |Policies          |
+|Schedule 2013   |C Vu (restricted) |Review a Book |Calendar      |Why Join?   |Contact Us        |
+|Speakers 2013   |Overload          |              |Mailing Lists |Types of Membership |Officers  |
+|Sessions 2013   |                  |              |Local Groups  |Fees        |Committee Meetings|
+|Conference 2012 |                  |              |Study Groups  |Join        |Annual Meetings   |
+|Conference 2011 |                  |              |  (restricted)|Renew       |Constitution      |
+|...             |                  |              |              |Change      |Policies          |
+|                |                  |              |              |Log-in      |                  |
 
 
 
@@ -57,15 +60,120 @@ Aliases
 
 Blocks
 ------
+TBD
 
 
 Content types
 -------------
+[Content types](http://drupal.org/node/21947): A single web site could contain many types of content, such as informational pages, news items, polls, blog posts, real estate listings, etc. In Drupal, each item of content is called a node, and each node belongs to a single content type, which defines various default settings for nodes of that type, such as whether the node is published automatically and whether comments are permitted. (Note that in previous versions of Drupal, content types were known as node types.)
+
+* Page (Drupal) - static information
+* Article (Drupal) - undifferentiated articles
+* News -
+* Conference -
+* Conference Schedule -
+* Conference Session -
+* Conference Speaker -
+* Book for Review -
+* Reviewed Book -
+* PDF - C Vu and Overload journals, conference slide decks
+* ...
 
 
 Taxonomy
 --------
+[Organizing content with taxonomies](http://drupal.org/documentation/modules/taxonomy): Taxonomy is the practice of classifying things. It allows you to connect, relate and classify your website’s content.
 
+### Vocabulary: Skill
+
+* basic (beginner)
+* intermediate
+* advanced
+
+Path: skill/basic
+
+### Vocabulary: Conference
+
+* keynote
+* speaker
+* schedule
+* session
+
+Path: conference/keynote
+
+### Vocabulary: Journal
+
+* cvu
+* overload
+
+Path: journal/cvu
+
+### Vocabulary: Book Review
+
+* [author]
+* [year]
+* [reviewer]
+
+Path: review/...
+
+### Vocabulary: Book Review Score
+
+* 1/5
+* 2/5
+* 3/5
+* 4/5
+* 5/5
+
+### Vocabulary: Subject
+
+* process
+* programming
+* design
+* testing
+* patterns
+
+Path: subject/process
+
+### Vocabulary: Process
+
+* agile
+* scrum
+* waterfall
+* xp
+
+Path: process/agile
+
+### Vocabulary: Design
+
+* atdd
+* bdd
+* ddd
+* tdd
+
+Path: design/tdd
+
+### Vocabulary: Programming Language
+
+* c
+* c98
+* c++
+* c++03
+* c++11
+* fortran
+* go
+* groovy
+* haskell
+* java
+* javascript
+* php
+* python
+
+Path: language/c
+
+
+Views
+-----
+[Working with Views](http://drupal.org/documentation/modules/views)
 
 
 Bottom menu
