@@ -17,7 +17,9 @@ There are various [[stakeholders]] in this project, such as ACCU members and the
 
 Some of the information is only available to members of ACCU, so the website must provide differentiation in access based on membership, supported by the [[membership system]]. To [protect personal information](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security) it is advisable to secure access to the website. An SSL certificate for transparent [secure http](http://en.wikipedia.org/wiki/HTTP_Secure) access is circa £20-50 per year.
 
-While writing this page, I also got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
+While writing this page, I got the opportunity to start working on a [[website prototype|Prototype v3]]. This is a great way to learn a few things about a new website.
+
+With the transition from one website to the next, there is the issue of [[backwards compatibility]], for example external links into the site.
 
 When its development is complete the new website enters the maintenance phase, in which new content is published, old content revised, proper functioning is safeguarded and changes are made based on knowledge of visitor behaviour. In short, [[there's a lot to do|Maintenance]].
 
