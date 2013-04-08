@@ -1,0 +1,34 @@
+With a new website, it is difficult to keep existing external links working that are based on the previous website.
+
+There may be several reasons for this, such as:
+
+* The new website may not have the content (HTML articles).
+* The links use non-descriptive names (Book reviews, HTML articles, sections).
+* In general, the organisation of the new site differs from the old one.
+
+There are several places that link to the current ACCU website
+
+* Personal websites
+* Social websites, such as [StackOverflow](), [LinkedIn](), [Google+]()
+
+Frequently linked-to content can be determined from e.g. [Google Analytics](https://www.google.com/analytics/) reports and from the [Google Webmaster Central](https://www.google.com/webmasters/tools/) *Links to your site* report.
+
+Insofar it is reasonably possible to keep external links working:
+
+* Determine which content is most linked to.
+* Provide aliases for backward compatibility for most linked content, if possible.
+* Personally and generally inform people that material may not be present anymore (in that form, such as html articles) and that links have changed (accu-general), so that they can correct or remove links.
+
+
+Aliases for backwards compatibility
+-----------------------------------
+For a limited number of frequently linked-to items aliases may be created. It may be good to add the top-X viewed HTML articles and the articles linked from StackOverflow as HTML articles to the new website.
+
+Examples of frequently viewed articles:
+
+* [journals/442](http://accu.org/index.php/journals/442) - Thaddaeus Frogley . An introduction to C++ Traits. June 2001.
+* [journals/233](http://accu.org/index.php/journals/233) - Mark Radford. C++ Interface Classes - An Introduction. August 2004.
+* [journals/551](http://accu.org/index.php/journals/551) - Richard Blundell. UML Relationships and Associations, Aggregation and Composition. February 1999.
+* [journals/1326](http://accu.org/index.php/journals/1326) - Chris Main. C++ Unit Test Frameworks. April 2007.
+* [journals/1524](http://accu.org/index.php/journals/1524) - Paul Grenyer. Model View Controller with Java Swing. December 2008.
+* [journals/389](http://accu.org/index.php/journals/389) -  Pete Goodliffe. STL-style Circular Buffers By Example. August 2002.
