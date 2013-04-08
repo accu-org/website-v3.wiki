@@ -17,15 +17,22 @@ Note: Administrative changes to the site configuration such as folder permission
 
 Contents
 --------
-* [Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
-* [Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
-* [Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
-* [Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
+* [Useful Drupal modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#drupal-modules)
+* [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
+* [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
+* [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#views-and-ctools-modules)
+* [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
+* [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
 
 
-Theme
------
+Useful Drupal modules
+---------------------
+To get some guidance on what modules to extend the core Drupal installation with, see [Top Drupal 7 Modules: Summer 2012 Edition](http://www.mediacurrent.com/blog/top-drupal-7-modules-summer-2012-edition).
+
+
+Change Theme
+------------
 24 March 2013
 
 I like to start by changing the theme to something that:
@@ -70,8 +77,8 @@ bartik was disabled successfully.                                               
 Via the Appearance, Settings screen of the default theme, uncheck `site slogan`, uncheck `Use the default logo` and upload a rough version of the slightly changed ACCU logo. Enter `https://twitter.com/accu2013` for Twitter social icon and ACCU info for LinkedIn, clear the other fields for social icons.
 
 
-Site structure
---------------
+On Site structure
+-----------------
 26 March 2013
 
 The information on the site revolves around the conferences, the C Vu and Overload journals, book reviews, ACCU's community aspect (mailing lists, local groups and study groups) and the ACCU membership.
@@ -89,8 +96,33 @@ Via the Appearance, Settings screen of the theme, set `Slide Descriptions` to:
 1. Mailing lists · Local groups · Study groups
 
 
-Security
---------
+Install Views and Ctools modules
+--------------------------------
+8 April 2013
+
+After a small spike on a book review content type and several vocabularies, it has become clear that the [Views module](http://drupal.org/project/views) is a natural candidate to for example create a page with a series of book reviews, similar to a Joomla Category Blog.
+
+Download Views module:
+
+```Bash
+$ drush pm-download views
+Project views (7.x-3.6) downloaded to ./sites/all/modules/views.               [success]
+Project views contains 2 modules: views_ui, views.
+```
+
+Download [CTools module](http://drupal.org/project/ctools) (dependency):
+
+```Bash
+$ drush pm-download ctools
+Project ctools (7.x-1.3) downloaded to ./sites/all/modules/ctools.             [success]
+Project ctools contains 9 modules: ctools_custom_content, ctools_access_ruleset, ctools_plugin_example, views_content, page_manager, ctools_ajax_sample, bulk_export, stylizer, ctools.
+```
+
+On the Modules, Views section, select both `Views` and `Views UI` and press `Save Configuration`. Press `Continue` for the resulting message *You must enable the Chaos tools module to install Views UI. Would you like to continue with the above?*
+
+
+On Security
+-----------
 [NTS-To be continued]
 
 One of the items on Mick Brooks' note "[ACCU Website. Notes on functionality for the accu-website](https://github.com/JustATrick/accu-website)" mentions that all usernames, passwords and subscription information (name + addresses etc.) are sent over HTTP in the clear. It would be possible to use HTTPS instead, however using a certificate is quite expensive (in the order of $250 - $600 per year). Using a self-signed certificate may confuse a visitor when the browser shows a dialog with a message such as "This certificate is not trusted...".
@@ -98,8 +130,8 @@ One of the items on Mick Brooks' note "[ACCU Website. Notes on functionality for
 [Securing your site](http://drupal.org/security/secure-configuration) is a section of the Drupal documentation.
 
 
-Backup and restore
-------------------
+On Backup and restore
+----------------------
 [NTS-To be continued]
 
 * [Drupal. Backing up and migrating a site](http://drupal.org/node/679054)
