@@ -24,11 +24,15 @@ Aliases for backwards compatibility
 -----------------------------------
 For a limited number of frequently linked-to items aliases may be created. It may be good to add the top-X viewed HTML articles and the articles linked from StackOverflow as HTML articles to the new website.
 
-Examples of frequently viewed articles:
+Examples of frequently viewed articles over the last year:
 
 * [journals/442](http://accu.org/index.php/journals/442) - Thaddaeus Frogley . An introduction to C++ Traits. June 2001.
 * [journals/233](http://accu.org/index.php/journals/233) - Mark Radford. C++ Interface Classes - An Introduction. August 2004.
 * [journals/551](http://accu.org/index.php/journals/551) - Richard Blundell. UML Relationships and Associations, Aggregation and Composition. February 1999.
-* [journals/1326](http://accu.org/index.php/journals/1326) - Chris Main. C++ Unit Test Frameworks. April 2007.
 * [journals/1524](http://accu.org/index.php/journals/1524) - Paul Grenyer. Model View Controller with Java Swing. December 2008.
+* [journals/1326](http://accu.org/index.php/journals/1326) - Chris Main. C++ Unit Test Frameworks. April 2007.
 * [journals/389](http://accu.org/index.php/journals/389) -  Pete Goodliffe. STL-style Circular Buffers By Example. August 2002.
+* [journals/236](http://accu.org/index.php/journals/236) - Tony Barrett-Powell. Handling Exceptions in finally. August 2004.
+* [journals/227](http://accu.org/index.php/journals/227) - Mikael Kilpeläinen. Lvalues and Rvalues. June 2004.
+* [journals/1527](http://accu.org/index.php/journals/1527) - Roel Vanhout. Iterators and Memberspaces. December 2008.
+* [journals/409](http://accu.org/index.php/journals/409) -Andrei Iltchenko. The C++ Template Argument Deduction. April 2002.
