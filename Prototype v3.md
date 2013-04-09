@@ -120,6 +120,16 @@ Project ctools contains 9 modules: ctools_custom_content, ctools_access_ruleset,
 
 On the Modules, Views section, select both `Views` and `Views UI` and press `Save Configuration`. Press `Continue` for the resulting message *You must enable the Chaos tools module to install Views UI. Would you like to continue with the above?*
 
+The Views module suggests to install the `advanced_help` module.
+
+```Bash
+$ drush pm-download advanced_help
+Project advanced_help (7.x-1.0) downloaded to ./sites/all/modules/advanced_help.  [success]
+Project advanced_help contains 2 modules: help_example, advanced_help.
+```
+
+On the Modules, Other section, select `Advanced help` and press `Save Configuration`.
+
 
 On Security
 -----------
