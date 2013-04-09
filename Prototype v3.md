@@ -21,7 +21,7 @@ Contents
 * [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
 * [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
 * [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#views-and-ctools-modules)
-* [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/_preview#install-devel-and-admin-menu-modules)
+* [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-devel-and-admin-menu-modules)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
