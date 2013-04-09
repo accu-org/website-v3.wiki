@@ -21,6 +21,7 @@ Contents
 * [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
 * [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
 * [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#views-and-ctools-modules)
+* [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/_preview#install-devel-and-admin-menu-modules)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -129,6 +130,27 @@ Project advanced_help contains 2 modules: help_example, advanced_help.
 ```
 
 On the Modules, Other section, select `Advanced help` and press `Save Configuration`.
+
+
+Install Devel and Admin menu modules
+------------------------------------
+9 April 2013
+
+In the screencasts [Taming the Beast: Learn Views with NodeOne](http://www.wunderkraut.com/blog/taming-the-beast-learn-views-with-nodeone/2011-03-21), instructor [Johan Falk](http://drupal.org/user/153998) uses the `Admin menu`, and `Devel` modules. Here we install those too.
+
+```Bash
+$ drush pm-download devel
+Project devel (7.x-1.3) downloaded to ./sites/all/modules/devel.             [success]
+Project devel contains 3 modules: devel_generate, devel, devel_node_access.
+```
+
+```Bash
+$ drush pm-download admin_menu
+Project admin_menu (7.x-3.0-rc4) downloaded to ./sites/all/modules/admin_menu. [success]
+Project admin_menu contains 3 modules: admin_menu_toolbar, admin_devel, admin_menu.
+```
+
+On the Modules, Core section deselect `Toolbar`, On the Modules, Administration section enable `Administration menu`.
 
 
 On Security
