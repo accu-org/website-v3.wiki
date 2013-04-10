@@ -159,7 +159,7 @@ On Security
 -----------
 [NTS-To be continued]
 
-One of the items on Mick Brooks' note "[ACCU Website. Notes on functionality for the accu-website](https://github.com/JustATrick/accu-website)" mentions that all usernames, passwords and subscription information (name + addresses etc.) are sent over HTTP in the clear. It would be possible to use HTTPS instead, however using a certificate is quite expensive (in the order of $250 - $600 per year). Using a self-signed certificate may confuse a visitor when the browser shows a dialog with a message such as "This certificate is not trusted...".
+One of the items on Mick Brooks' note "[ACCU Website. Notes on functionality for the accu-website](https://github.com/JustATrick/accu-website)" mentions that all usernames, passwords and subscription information (name + addresses etc.) are sent over HTTP in the clear. To protect personal information it is advisable to secure access to the website. An SSL certificate for transparent secure http access is circa £20-50 per year. Using a self-signed certificate instead may confuse a visitor when the browser shows a dialog with a message such as "This certificate is not trusted...".
 
 [Securing your site](http://drupal.org/security/secure-configuration) is a section of the Drupal documentation.
 
