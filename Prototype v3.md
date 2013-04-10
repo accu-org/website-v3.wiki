@@ -17,7 +17,7 @@ Note: Administrative changes to the site configuration such as folder permission
 
 Contents
 --------
-* [Useful Drupal modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#drupal-modules)
+* [Learn Drupal](https://github.com/accu-org/website-v3/wiki/Prototype-v3#learn-drupal)
 * [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
 * [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
 * [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#views-and-ctools-modules)
@@ -27,9 +27,9 @@ Contents
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
 
 
-Useful Drupal modules
----------------------
-To get some guidance on what modules to extend the core Drupal installation with, see [Top Drupal 7 Modules: Summer 2012 Edition](http://www.mediacurrent.com/blog/top-drupal-7-modules-summer-2012-edition).
+Learn Drupal
+------------
+Besides reading the [Drupal online documentation](), watching screencasts is a nice way to learn Drupal. [BuildAModule Videos Library](http://buildamodule.com/) has many screencasts, some of which are free. Former Drupal instructor [Johan Falk](http://drupal.org/user/153998) created [Taming the Beast: Learn Views with NodeOne](http://www.wunderkraut.com/blog/taming-the-beast-learn-views-with-nodeone/2011-03-21), a series of 27 free screencasts. To get some guidance on what modules to extend the core Drupal installation with, see [Top Drupal 7 Modules: Summer 2012 Edition](http://www.mediacurrent.com/blog/top-drupal-7-modules-summer-2012-edition).
 
 
 Change Theme
