@@ -21,7 +21,6 @@ Insofar it is reasonably possible to keep external links working:
 
 For some HTML articles an alias may be created into the corresponding journal PDF, such as:
 
-
 >[journals/1606](http://accu.org/index.php/journals/1606) =&gt; [.../Overload95.pdf#page=5](http://accu.org/var/uploads/journals/overload95.pdf#page=5)
 
 Note that not all journals are available as PDF, notably:
