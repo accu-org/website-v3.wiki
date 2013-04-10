@@ -26,8 +26,8 @@ For some HTML articles an alias may be created into the corresponding journal PD
 
 Note that not all journals are available as PDF, notably:
 
-* C Vu ...
-* Overload ...
+* C Vu 02.1&ndash;14.3.
+* Overload 1&ndash;4, 17/18, 28&ndash;46.
 
 
 Aliases for backwards compatibility
