@@ -18,12 +18,12 @@ Note: Administrative changes to the site configuration such as folder permission
 Contents
 --------
 * [Learn Drupal](https://github.com/accu-org/website-v3/wiki/Prototype-v3#learn-drupal)
-* [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#theme)
-* [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#site-structure)
-* [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#views-and-ctools-modules)
+* [Change Theme](https://github.com/accu-org/website-v3/wiki/Prototype-v3#change-theme)
+* [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-site-structure)
+* [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-views-and-ctools-modules)
 * [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-devel-and-admin-menu-modules)
-* [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#security)
-* [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#backup-and-restore)
+* [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
+* [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
 
 
