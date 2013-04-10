@@ -48,7 +48,7 @@ The theme is [Premium Responsive](http://drupal.org/project/responsive).
 >
 >Install from a URL: http://ftp.drupal.org/files/projects/responsive-7.x-1.6.tar.gz
 
-However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to configure the site. To use drush, cd to the root folder of the website, where the file `index.php` resides.
+However this is not how we'll go about. Instead we'll use SSH access and [drush](http://drush.ws/) to install modules on the site. To use drush, cd to the root folder of the website, where the file `index.php` resides.
 
 Install Premium Responsive theme:
 
@@ -151,6 +151,8 @@ Project admin_menu contains 3 modules: admin_menu_toolbar, admin_devel, admin_me
 ```
 
 On the Modules, Core section deselect `Toolbar`, On the Modules, Administration section enable `Administration menu`.
+
+Then, via the new Admin menu, generate 5 new users and 50 new articles. To do so, select Configuration > Development > Generate users and Generate content.
 
 
 On Security
