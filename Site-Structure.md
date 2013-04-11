@@ -75,7 +75,7 @@ Content types
 * Conference Session -
 * Conference Speaker -
 * Book for Review -
-* Reviewed Book -
+* Book Review -
 * PDF - C Vu and Overload journals, conference slide decks
 * ...
 
@@ -116,7 +116,9 @@ Path: journal/cvu
 
 Path: review/...
 
-### Vocabulary: Book Review Score
+### Vocabulary: Book Review Rating
+
+TBD: Star rating module
 
 * 1/5
 * 2/5
