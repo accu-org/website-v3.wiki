@@ -1,5 +1,7 @@
 What must be present and working to replace the old website with the new one? How to make the transisition?
 
+See also the [[maintenance table|Maintenance]].
+
 TBD
 
 Information and functionality
