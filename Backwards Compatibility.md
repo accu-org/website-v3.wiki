@@ -1,6 +1,14 @@
-With a new website, it is difficult to keep existing external links working that are based on the previous website.
+Contents
+--------
+With a new website, it is difficult to keep existing external links working that are based on the previous website. Here we take a look at what we can do.
 
-There may be several reasons for this, such as:
+* [Existing links into the website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#existing-links -into-the-website)
+* [Initial redirect of all journal  articles](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#initial-redirect-of-all-journal-articles)
+* [Aliases for backwards compatibility](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#aliases-for-backwards-compatibility)
+
+Existing links into the website
+-------------------------------
+There may be several reasons why it is difficult to keep existing external links working, such as:
 
 * The new website may not have the content (HTML articles).
 * The links use non-descriptive names (Book reviews, HTML articles, sections).
@@ -13,7 +21,7 @@ There are several places that link to the current ACCU website
 
 Frequently linked-to content can be determined from e.g. [Google Analytics](https://www.google.com/analytics/) reports and from the [Google Webmaster Central](https://www.google.com/webmasters/tools/) *Links to your site* report.
 
-Insofar it is reasonably possible to keep external links working:
+Initially we can redirect all links to the journal HTML articles to the old website. Then, insofar it is reasonably possible to keep external links working:
 
 * Determine which content is most linked to.
 * Provide aliases for backward compatibility for most linked content, if possible.
@@ -27,6 +35,15 @@ Note that not all journals are available as PDF, notably:
 
 * C Vu 02.1&ndash;14.3.
 * Overload 1&ndash;4, 17/18, 28&ndash;46.
+
+
+Initial redirect of all journal articles
+----------------------------------------
+Using the Apache websserver's [rewriting module](http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html) we can redirect all old-format requests to the HTML journal articles to the old website. To do this, add a rule such as the following to the new website's .htaccess file:
+
+>RewriteRule ^index.php/journals/(.*)   http\://old.accu.org/index.php/journals/$1   [R,L]
+
+Journal articles can then be added to the new website *and under a different URL* in a gradual manner. Note that this solution can not coexist with that of the next section.
 
 
 Aliases for backwards compatibility

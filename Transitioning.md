@@ -19,7 +19,7 @@ User facing:
 * Conference information (last or all ?).
 * Book reviews (recent or all ?).
 * All C Vu (members) and Overload (public) journals that are available in PDF format.
-* C Vu and Overload journal HTML articles that are not available from PDFs (some or all?)
+* Redirect to old website for all C Vu and Overload journal HTML articles that are not available from PDFs
 * Membership system working and existing member account information is present.
 * Member can login and get access to member-only information.
 * ...
