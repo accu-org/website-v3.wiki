@@ -1,7 +1,7 @@
-Contents
---------
 With a new website, it is difficult to keep existing external links working that are based on the previous website. Here we take a look at what we can do.
 
+Contents
+--------
 * [Existing links into the website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#existing-links -into-the-website)
 * [Initial redirect of all journal  articles](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#initial-redirect-of-all-journal-articles)
 * [Aliases for backwards compatibility](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#aliases-for-backwards-compatibility)
