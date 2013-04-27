@@ -160,7 +160,7 @@ Redirect HTML journal articles
 ------------------------------
 26 April 2013
 
-It will be probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working. For this, redirect links of the form `journals/123` to the old website in the .htaccess file, e.g.:
+It will probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working. For this, redirect links of the form `journals/123` to the old website in the .htaccess file, e.g.:
 
 ```
 RewriteRule ^journals/(.*)  http://accu.org/index.php/journals/$1  [R,L]

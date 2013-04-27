@@ -4,7 +4,8 @@ Contents
 --------
 * [Existing links into the website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#existing-links -into-the-website)
 * [Initial redirect of all journal  articles](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#initial-redirect-of-all-journal-articles)
-* [Aliases for backwards compatibility](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#aliases-for-backwards-compatibility)
+* [Old articles on the new website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#old-articles-on-the-new-website)
+
 
 Existing links into the website
 -------------------------------
@@ -39,18 +40,18 @@ Note that not all journals are available as PDF, notably:
 
 Initial redirect of all journal articles
 ----------------------------------------
-It will be probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working.
+It will probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working.
 
-Using the Apache websserver's [rewriting module](http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html) we can redirect all old-format requests to the HTML journal articles to the old website. To do this, add a rule such as the following to the new website's .htaccess file:
+To redirect these requests, we can use the Apache websserver's [rewriting module](http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html) and add a rule such as the following to the new website's .htaccess file:
 
 >RewriteRule ^index.php/journals/(.*)   http\://old.accu.org/index.php/journals/$1   [R,L]
 
-Journal articles can then be added to the new website *and under a different URL* in a gradual manner. Note that this solution can not coexist with that of the next section. See also [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles) on the [[Prototype page|Prototype v3]].
+Journal articles can then be added to the new website *and under a different URL* in a gradual manner. See also [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles) on the [[Prototype page|Prototype v3]].
 
 
-Aliases for backwards compatibility
------------------------------------
-For a limited number of frequently linked-to items aliases may be created. It may be good to add the top-X viewed HTML articles and the articles linked from StackOverflow as HTML articles to the new website.
+Old articles on the new website
+-------------------------------
+It may be a good idea to at least add the top-X viewed HTML articles and the articles linked from StackOverflow as HTML articles to the new website.
 
 Examples of frequently viewed articles over the last year:
 
@@ -63,4 +64,6 @@ Examples of frequently viewed articles over the last year:
 * [journals/236](http://accu.org/index.php/journals/236) - Tony Barrett-Powell. Handling Exceptions in finally. August 2004.
 * [journals/227](http://accu.org/index.php/journals/227) - Mikael Kilpeläinen. Lvalues and Rvalues. June 2004.
 * [journals/1527](http://accu.org/index.php/journals/1527) - Roel Vanhout. Iterators and Memberspaces. December 2008.
-* [journals/409](http://accu.org/index.php/journals/409) -Andrei Iltchenko. The C++ Template Argument Deduction. April 2002.
+* [journals/409](http://accu.org/index.php/journals/409) - Andrei Iltchenko. The C++ Template Argument Deduction. April 2002.
+
+These articles (should) appear under a different URL than the original articles and old-URL aliases to them should be be created. These aliases can be made within Drupal, note however that when the [wildcard redirect](https://github.com/accu-org/website-v3/wiki/_preview#initial-redirect-of-all-journal-articles) is used, redirects *into the new website* for these articles should be made before the wildcard redirect in the .htaccess file.
