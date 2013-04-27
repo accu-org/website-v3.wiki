@@ -43,7 +43,7 @@ Using the Apache websserver's [rewriting module](http://httpd.apache.org/docs/2.
 
 >RewriteRule ^index.php/journals/(.*)   http\://old.accu.org/index.php/journals/$1   [R,L]
 
-Journal articles can then be added to the new website *and under a different URL* in a gradual manner. Note that this solution can not coexist with that of the next section. See also [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles) on the [[Prototype page]].
+Journal articles can then be added to the new website *and under a different URL* in a gradual manner. Note that this solution can not coexist with that of the next section. See also [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles) on the [[Prototype page|Prototype v3]].
 
 
 Aliases for backwards compatibility
