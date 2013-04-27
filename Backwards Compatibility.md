@@ -49,6 +49,13 @@ To redirect these requests, we can use the Apache websserver's [rewriting module
 
 Journal articles can then be added to the new website *and under a different URL* in a gradual manner. See also [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles) on the [[Prototype page|Prototype v3]].
 
+The same article is now available under two different URLs, e.g. <http://accu.org/> and <http://old.accu.org/>. This has several effects on search machine results:
+
+* initially page ranks suffer due to multiple links to the same content.
+* links gradually change from <http://accu.org/> to e.g. <http://old.accu.org/>.
+
+Instructing search engines to no longer index the old website will eventually lead to a loss of links. See also [Duplicate Content](http://www.seomoz.org/learn-seo/duplicate-content) and Google Webmaster Tools, [301 redirects](https://support.google.com/webmasters/bin/answer.py?hl=en&answer=93633&topic=2371325&ctx=topic).
+
 
 Old articles on the new website
 -------------------------------
@@ -67,4 +74,6 @@ Examples of frequently viewed articles over the last year:
 * [journals/1527](http://accu.org/index.php/journals/1527) - Roel Vanhout. Iterators and Memberspaces. December 2008.
 * [journals/409](http://accu.org/index.php/journals/409) - Andrei Iltchenko. The C++ Template Argument Deduction. April 2002.
 
-These articles (should) appear under a different URL than the original articles and old-URL aliases to them should be be created. These aliases can be made within Drupal, note however that when the [wildcard redirect](https://github.com/accu-org/website-v3/wiki/_preview#initial-redirect-of-all-journal-articles) is used, redirects *into the new website* for these articles should be made before the wildcard redirect in the .htaccess file.
+These articles (should) appear under a different URL than the original articles and old-URL aliases to them should be be created. These aliases can be made within Drupal, note however that when the [wildcard redirect](https://github.com/accu-org/website-v3/wiki/_preview#initial-redirect-of-all-journal-articles) is used, redirects *into the new website* for these articles should be made before the wildcard redirect in the .htaccess file. For example:
+
+>RewriteRule ^index.php/journals/123   /node/30   [L,R=301]
