@@ -166,7 +166,7 @@ It will be probably not be easy to properly load all HTML journal articles into 
 RewriteRule ^journals/(.*)  http://accu.org/index.php/journals/$1  [R,L]
 ```
 
-For example <http://prototype.accu.org/journals/442> links to the article An introduction to C++ Traits. June 2001 by  Thaddaeus Frogley on <http://accu.org/>.
+For example <http://prototype.accu.org/journals/442> links to the article *An introduction to C++ Traits. June 2001* by Thaddaeus Frogley on <http://accu.org/>.
 
 Note that here the redirection is from prototype to current site (to be changed to e.g. old.accu.org).
 
