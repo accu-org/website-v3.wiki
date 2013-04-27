@@ -25,7 +25,8 @@ Frequently linked-to content can be determined from e.g. [Google Analytics](http
 Initially we can redirect all links to the journal HTML articles to the old website. Then, insofar it is reasonably possible to keep external links working:
 
 * Determine which content is most linked to.
-* Provide aliases for backward compatibility for most linked content, if possible.
+* Add frequently linked-to content to the new website.
+* Provide aliases for backward compatibility for most-linked content.
 * Personally and generally inform people that material may not be present anymore (in that form, such as html articles) and that links have changed (accu-general), so that they can correct or remove links.
 
 For some HTML articles an alias may be created into the corresponding journal PDF, such as:
