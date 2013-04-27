@@ -22,6 +22,7 @@ Contents
 * [On Site structure](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-site-structure)
 * [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-views-and-ctools-modules)
 * [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-devel-and-admin-menu-modules)
+* [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -153,6 +154,21 @@ Project admin_menu contains 3 modules: admin_menu_toolbar, admin_devel, admin_me
 On the Modules, Core section deselect `Toolbar`, On the Modules, Administration section enable `Administration menu`.
 
 Then, via the new Admin menu, generate 5 new users and 50 new articles. To do so, select Configuration > Development > Generate users and Generate content.
+
+
+Redirect HTML journal articles
+------------------------------
+26 April 2013
+
+It will be probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working. For this, redirect links of the form `journals/123` to the old website in the .htaccess file, e.g.:
+
+```
+RewriteRule ^journals/(.*)  http://accu.org/index.php/journals/$1  [R,L]
+```
+
+For example <http://prototype.accu.org/journals/442> links to the article An introduction to C++ Traits. June 2001 by  Thaddaeus Frogley on <http://accu.org/>.
+
+Note that here the redirection is from prototype to current site (to be changed to e.g. old.accu.org).
 
 
 On Security
