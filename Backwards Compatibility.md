@@ -1,4 +1,4 @@
-With a new website, it is difficult to keep existing external links working that are based on the previous website. Here we take a look at what we can do.
+With a new website, it is difficult to keep existing external links working that are based on the previous website. Also, it may not be easy to properly load all HTML journal articles into the new website. Here we take a look at what we can do.
 
 Contents
 --------
@@ -39,6 +39,8 @@ Note that not all journals are available as PDF, notably:
 
 Initial redirect of all journal articles
 ----------------------------------------
+It will be probably not be easy to properly load all HTML journal articles into the new website. To start using the new website without doing so, we can redirect access to HTML journal articles to the old website and thus keep existing external links to them working.
+
 Using the Apache websserver's [rewriting module](http://httpd.apache.org/docs/2.0/mod/mod_rewrite.html) we can redirect all old-format requests to the HTML journal articles to the old website. To do this, add a rule such as the following to the new website's .htaccess file:
 
 >RewriteRule ^index.php/journals/(.*)   http\://old.accu.org/index.php/journals/$1   [R,L]
