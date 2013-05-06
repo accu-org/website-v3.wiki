@@ -13,7 +13,7 @@ Contents
 
 ACCU's mission
 --------------
-ACCU is an organisation of programmers who care about professionalism in programming. ACCU aims to help programmers develop their skills and professionalism by publishing journals, running targeted study groups and a yearly conference, and hosting mailing lists to stimulate contact between programmers regardless how experienced they are.
+ACCU is an organisation for anyone interested in developing and improving programming skills. ACCU welcomes everyone who is interested in any programming language. ACCU supports its members by hosting mailing lists, running a yearly conference, publishing journals and organising online study groups.
 
 
 Major audiences
@@ -66,7 +66,6 @@ TBD
 
 Usage scenarios
 ----------------
-
 I like to collect the usage scenarios for the different roles together here and describe them as the narrative part of a [BDD style story](http://dannorth.net/whats-in-a-story/).
 
 Besides from personas and their goals and tasks, usage scenarios may also be determined from the actual use of the current website as can be seen from [Google Analytics](http://www.google.com/analytics/) reports.
@@ -74,7 +73,11 @@ Besides from personas and their goals and tasks, usage scenarios may also be det
 
 ### As a website visitor
 
-* As a website visitor, I want to immediately see that this website is about programming-related subjects, so that I quickly can decide to look further or leave.
+* As a website visitor, I want to immediately see that this website is about programming-related subjects, so that I quickly can decide to look further or leave. [slogan: Professionalism in Programming]
+
+* As a website visitor, I want to immediately see what the main themes are, so that I quickly can decide to look further or leave. [menu themes]
+
+* As a website visitor, I expect a search facility at the top-right, so that I can quickly look for an answer to my question.
 
 ### As a programmer
 
@@ -88,7 +91,9 @@ Besides from personas and their goals and tasks, usage scenarios may also be det
 
 ### As a conference speaker
 
-### As a member
+### As a prospective ACCU member
+
+### As an ACCU member
 
 ### As an ACCU officer
 
@@ -152,4 +157,64 @@ MB, TBD:
 * As an Editor I want to be able to easily curate a selection of articles so I can keep it fresh.
 
 
+CO:
 
+ * As a programmer, I would like to see the activities and contributions of my peers such as articles and events, so that I can also contribute and learn from them
+
+ * As a beginning programmer, I would like to see what benefits the ACCU will bring to the progression of my career, so that I can see if this is the group for me with my (potentially) limited funds.
+
+ * As an experienced programmer, I would like to see the activities and contributions of my peers such as articles and events, so that I can also contribute and learn from them
+
+ * As a conference visitor, I . . .  , so that . . .  (What is a Conference Visitor and how does it differ from Attendee?)
+
+ * As a conference attendee, I want to see the conference costs, speakers and schedule, so that I can decide if the conference is worth my time and money or plan which days/sessions I'd like to attend.  I would also like easy access to practical details such as location and recommended hotels so that I can plan accordingly.
+
+ * As a conference speaker, I need access to practical details such as location and also the schedule, so that I can plan accordingly.
+
+ * As a ACCU member, I want to see the latest news, events, meetups, journals and notifications, so that I am kept up to date and aware of all the facilities and information available to me or that I can get involved in.
+
+ * As a non-ACCU-member, I want to know rather quickly what the ACCU offers
+and how it differs from other subscription requiring groups such as the [BCS](http://www.bcs.org/), the [IET](http://www.theiet.org/), [ACM](http://www.acm.org/), etc, so that I can quickly decide if the ACCU is worth my time and money.
+
+
+BP:
+
+* As a programmer, I need access to a ton of information on tools, methods, technologies, etc -- so I can do my work better and deal with my curiosity.
+
+* As a beginning programmer, I want to know how to grow efficiently in general and do deal with my immediate problems, so I can keep my job and possibly move to a better one.
+
+* As an experienced programmer, I'm interested in expanding the horizon in both knowledge and IRL performance, so I can find working places where my experience can be actually used for good and is welcome; also to have more fun finally
+
+* As a conference visitor, I want to see vital details about the conf: its time, place, content, price (!), and do sign-up -- so I can make up plans way ahead and when made up my mind proceed without wasting time.
+
+* As a ACCU member, I'm interested in other members, what they do, how to reach them -- so so I can ask or provide help, get into social activitty.
+
+* As a non-ACCU-member, I what to know what is ACCU about and why it's better in than out -- so I can decide to join or pass.
+
+
+DSL:
+
+I'd like to see a site that doesn't indicate the organisation has forgotten the capabilities of HTML5, JavaScript and is designed by people (or computes, I guess :P) with design and user experience skills.
+
+Don't like at me - unfortunately - design skills are an incomplete problem for me; I can point at something and say that design is good or bad and even sometimes give reasons. But getting a design from scratch...forget it.
+
+* As a non-conference-visitor, I . . .  , so that . . .
+I'm none of them but the ability to link into the conference papers and such when/if they are released would be quite handy.
+
+* As a ACCU member, I can manage my membership easily - figuring out how to determine what was my e-mail address in the current interface and how to subscribe to the members list felt like sacrificing a chicken vicariously at the local Inghams Chicken factory might have been easier, if less effective.
+
+* As a non-ACCU-member, I want it's easy to join; like dead, super easy.
+
+* As a non-ACCU-member, I want it's easy to contact the appropriate person (membership secretary or something like that) for information if unsure.
+
+* As a non-ACCU-member, I want it's easy to see what we're about.
+
+
+IB:
+
+* As a website visitor, I'd like access to book reviews for me to reference when buying a book.
+
+* As a programmer, I would like to see links to key web sites about programming topics.
+
+* As a ACCU member, I like being able to access CVu and Overload articles online. Saves shelf
+space.
