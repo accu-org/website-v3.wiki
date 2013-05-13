@@ -23,6 +23,12 @@ Contents
 * [Install Views and Ctools modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-views-and-ctools-modules)
 * [Install Devel and Admin menu modules](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-devel-and-admin-menu-modules)
 * [Redirect HTML journal articles](https://github.com/accu-org/website-v3/wiki/Prototype-v3#redirect-html-journal-articles)
+* [Enable search for everyone](https://github.com/accu-org/website-v3/wiki/Prototype-v3#enable-search-for-everyone)
+* [Create about pages](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-about-pages)
+* [Create journal content types](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-journal-content-types)
+* [Create book review content types](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-book-review-content-types)
+* [Create membership content type](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-membership-content-type)
+* [Create local groups menu](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-local-groups-menu)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -177,6 +183,60 @@ RewriteRule ^index.php/journals/123   /node/30   [L,R=301]
 ```
 
 Thus the link <http://prototype.accu.org/index.php/journals/123> (currently) accesses the article *Cui Inhibeo Patria Typicus* on the new wesite.
+
+
+Enable search for everyone
+--------------------------
+11 May 2013
+
+On the People, permissions section, enable `Use search` for `anonymous user` a for `authenticated user`.
+
+
+Create about pages
+------------------
+12 May 2013
+
+* About
+* Contact Us
+
+
+Create journal content types
+----------------------------
+12 May 2013
+
+* About journals page
+* CVu journal content type
+* Overload journal content type
+* CVu journal view
+* Overload journal view
+
+
+Create book review content types
+--------------------------------
+12 May 2013
+
+* Review a book page
+* Book Review content type
+* Books Review view
+* Books for Review view
+* Books in Review view
+
+
+Create membership content type
+------------------------------
+12 May 2013
+
+* Membership content type
+* Membership (placeholder) pages
+* Membership view
+
+
+Create local groups menu
+------------------------
+12 May 2013
+
+* Local Groups page
+* Local Groups menu
 
 
 On Security

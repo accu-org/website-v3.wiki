@@ -36,26 +36,36 @@ Menu
 Aliases
 -------
 * accu.org/conference - the current conference opening page.
-* accu.org/speakers - the current conference speakers page.
-* accu.org/schedule - the current conference schedule page.
-* accu.org/sessions - the current conference sessions page.
-* accu.org/cvu - the Overload opening page and some journals if logged in.
-* accu.org/overload - the C Vu opening page and some journals.
+* accu.org/conference/speakers - the current conference speakers page.
+* accu.org/conference/schedule - the current conference schedule page.
+* accu.org/conference/sessions - the current conference sessions page.
+* accu.org/journal - about the C Vu and Overload journals.
+* accu.org/journals/cvu - the C Vu journals, linked if logged in.
+* accu.org/journals/overload - the Overload journals.
 * accu.org/reviews - the Book review opening page and tag select and search facility.
+* accu.org/reviews/about - the page describing the Book review facility.
+* accu.org/reviews/todo - the Book available for review.
+* accu.org/reviews/doing - the Book being reviewed.
 * accu.org/calendar - the (Google) Calendar of events.
-* accu.org/lists - the mailing lists page; restricted to accu-general and several others unless logged in.
-* accu.org/local - local groups, ACCU near you.
-* accu.org/study - Study groups.
-* accu.org/join - the page to join ACCU.
-* accu.org/renew - the page to renew ACCU membership.
-* accu.org/change - the page to change ACCU membership.
-* accu.org/officers - the ACCU committee officers.
-* accu.org/committee - the ACCU committee meetings.
-* accu.org/agm - the Annual General Meetings.
-* accu.org/constitution - the ACCU constitution.
-* accu.org/complaints - the ACCU complaints procedure.
+* accu.org/mailinglists - the mailing lists page; restricted to accu-general and several others unless logged in.
+* accu.org/localgroups - local groups, ACCU near you.
+* accu.org/localgroups/usa - USA local group.
+* accu.org/localgroups/oxford - Oxford local group.
+* accu.org/studygroups - online study groups.
+* accu.org/studygroups/<name> - <name> online study groups.
+* accu.org/membership - all pages about ACCU membership.
+* accu.org/membership/whyjoin - the page about reasons to join ACCU.
+* accu.org/membership/join - the page to join ACCU.
+* accu.org/membership/fees - the page about ACCU membership fees.
+* accu.org/membership/renew - the page to renew ACCU membership.
+* accu.org/membership/change - the page to change ACCU membership.
 * accu.org/about - the ACCU about page.
 * accu.org/contact - the ACCU contact page, info at accu dot org.
+* accu.org/accu/officers - the ACCU committee officers.
+* accu.org/accu/committee - the ACCU committee meetings.
+* accu.org/accu/agm - the Annual General Meetings.
+* accu.org/accu/constitution - the ACCU constitution.
+* accu.org/accu/complaints - the ACCU complaints procedure.
 
 
 Blocks
@@ -67,7 +77,7 @@ Content types
 -------------
 [Content types](http://drupal.org/node/21947): A single web site could contain many types of content, such as informational pages, news items, polls, blog posts, real estate listings, etc. In Drupal, each item of content is called a node, and each node belongs to a single content type, which defines various default settings for nodes of that type, such as whether the node is published automatically and whether comments are permitted. (Note that in previous versions of Drupal, content types were known as node types.)
 
-* Page (Drupal) - static information
+* Basic page (Drupal) - static information
 * Article (Drupal) - undifferentiated articles
 * News -
 * Conference -
