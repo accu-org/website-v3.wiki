@@ -29,6 +29,9 @@ Contents
 * [Create book review content types](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-book-review-content-types)
 * [Create membership content type](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-membership-content-type)
 * [Create local groups menu](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-local-groups-menu)
+* [Create sidebar menus](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-sidebar-menus)
+* [Hide User Login Menu](https://github.com/accu-org/website-v3/wiki/Prototype-v3#hide-user-login-menu)
+* [Install Redirect 403 to User Login module](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-redirect-403-to-user-login-module)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -237,6 +240,44 @@ Create local groups menu
 
 * Local Groups page
 * Local Groups menu
+
+
+Create sidebar menus
+--------------------
+13 May 2013
+
+* Journals menu (Home, Journals Home, C Vu Journal, Overload Journal)
+* Book Reviews menu (Home, Book Reviews, Review a Book, Books for Review, Books in Review)
+* Community menu (Home, Community Home, ...)
+* Membership menu (Home, ...)
+* Local Groups menu
+* Study Groups menu
+* About menu
+
+
+Install Redirect 403 to User Login module
+-----------------------------------------
+13 May 2013
+
+In preparation to control access to member-only content, install the [Redirect 403 to User Login module](http://drupal.org/project/r4032login).
+
+Download r4032login module:
+
+```Bash
+$ drush pm-download r4032login
+Project r4032login (7.x-1.5) downloaded to /home/accuorg/dev_html/sites/all/modules/r4032login.         [success]
+```
+
+On the Modules, Other section, select `Advanced help` and press `Save Configuration`.
+
+Via `Configure` next to the module you can configure the 'access denied' message in the `Error Pages` section. The default message is: 'Access denied. You must login to view this page.'). Change it to: 'The requested page is for members only. Please login.'.
+
+
+Hide User Login menu
+--------------------
+14 May 2013
+
+To reduce clutter, remove the User Login menu with log in fields (blocks). Log in is available from Membership menu and will be presented when required.
 
 
 On Security
