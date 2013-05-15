@@ -286,7 +286,7 @@ Install CKEditor
 ----------------
 15 May 2013
 
-For easy editing we install [CKEditor](http://drupal.org/project/ckeditor). Download the [full CKEditor package as .tar.gz](http://ckeditor.com/download) and locate it in `directory`.
+For easy editing we install [CKEditor](http://drupal.org/project/ckeditor). Download the [full CKEditor package as .tar.gz](http://ckeditor.com/download) and save it in a temporary location.
 
 ```Bash
 $ drush pm-download ckeditor
@@ -294,7 +294,7 @@ Project ckeditor (7.x-1.13) downloaded to /home/accuorg/dev_html/sites/all/modul
 ```
 Via Modules, section User interface, select CKEditor and press `Save Configuration`. Then on Modules, section User interface, CKEditor, press `Help` and open the `Readme` for further instructions where to locate the CKEditor files from the full download above.
 
-Place `ckeditor_4.1.1_full.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor`.
+Place `ckeditor_4.1.1_full.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor` and extract its contents.
 
 ```Bash
 $ cd /home/accuorg/dev_html/sites/all/modules/ckeditor
