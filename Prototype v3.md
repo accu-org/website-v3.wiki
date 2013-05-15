@@ -32,6 +32,8 @@ Contents
 * [Create sidebar menus](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-sidebar-menus)
 * [Hide User Login Menu](https://github.com/accu-org/website-v3/wiki/Prototype-v3#hide-user-login-menu)
 * [Install Redirect 403 to User Login module](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-redirect-403-to-user-login-module)
+* [Install CKEditor](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckeditor)
+* [Install  CKFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckfinder)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -278,6 +280,39 @@ Hide User Login menu
 14 May 2013
 
 To reduce clutter, remove the User Login menu with log in fields (blocks). Log in is available from Membership menu and will be presented when required.
+
+
+Install CKEditor
+----------------
+15 May 2013
+
+For easy editing we install [CKEditor](http://drupal.org/project/ckeditor). Download the [full CKEditor package as .tar.gz](http://ckeditor.com/download) and locate it in `directory`.
+
+```Bash
+$ drush pm-download ckeditor
+Project ckeditor (7.x-1.13) downloaded to /home/accuorg/dev_html/sites/all/modules/ckeditor.          [success]
+```
+Via Modules, section User interface, select CKEditor and press `Save Configuration`. Then on Modules, section User interface, CKEditor, press `Help` and open the `Readme` for further instructions where to locate the CKEditor files from the full download above.
+
+Place `ckeditor_4.1.1_full.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor`.
+
+```Bash
+$ cd /home/accuorg/dev_html/sites/all/modules/ckeditor
+$ tar xzvf ckeditor_4.1.1_full.tar.gz
+```
+
+See People, Permissions tab, CKEditor section for permissions to  Administer CKEditor access and Customize CKEditor appearance.
+
+Disable the line break converter for Filtered HTML and Full HTML via the Configuration, Content authoring, Text formats" section (recommended).
+
+Now CKEditor is ready to use.
+
+
+Install CKFinder
+----------------
+15 May 2013
+
+Defer until need has become more clear.
 
 
 On Security
