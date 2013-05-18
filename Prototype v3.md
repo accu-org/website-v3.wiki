@@ -321,8 +321,8 @@ Change Text Format order
 ------------------------
 18 May 2013
 
-Via Configuration, Content Authoring, sectio Text formats, change text order format to Full HTML, Filtered HTML, Plain Text.
-(http::/prototype.accu.org/admin/config/content/formats)
+Via Configuration, Content Authoring, section Text formats, change text order format to `Full HTML`, `Filtered HTML`, `Plain Text`.
+(http://prototype.accu.org/admin/config/content/formats)
 
 
 Search Engine Optimisation (SEO)
