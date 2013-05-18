@@ -33,7 +33,9 @@ Contents
 * [Hide User Login Menu](https://github.com/accu-org/website-v3/wiki/Prototype-v3#hide-user-login-menu)
 * [Install Redirect 403 to User Login module](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-redirect-403-to-user-login-module)
 * [Install CKEditor](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckeditor)
-* [Install  CKFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckfinder)
+* [Install CKFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckfinder)
+* [Change Text Format order](https://github.com/accu-org/website-v3/wiki/Prototype-v3#change-text-format-order)
+* [Search Engine Optimisation (SEO)](https://github.com/accu-org/website-v3/wiki/Prototype-v3#search-engine-optimisation-seo)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
 * [Administrative changes](https://github.com/accu-org/website-v3/wiki/Prototype-v3#administrative-changes)
@@ -313,6 +315,19 @@ Install CKFinder
 15 May 2013
 
 Defer until need has become more clear.
+
+
+Change Text Format order
+------------------------
+18 May 2013
+
+Via Configuration, Content Authoring, sectio Text formats, change text order format to Full HTML, Filtered HTML, Plain Text.
+(http::/prototype.accu.org/admin/config/content/formats)
+
+
+Search Engine Optimisation (SEO)
+--------------------------------
+[NTS-To be continued]
 
 
 On Security
