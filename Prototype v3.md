@@ -34,6 +34,7 @@ Contents
 * [Install Redirect 403 to User Login module](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-redirect-403-to-user-login-module)
 * [Install CKEditor](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckeditor)
 * [Install CKFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckfinder)
+* [Install elFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-elfinder)
 * [Change Text Format order](https://github.com/accu-org/website-v3/wiki/Prototype-v3#change-text-format-order)
 * [Search Engine Optimisation (SEO)](https://github.com/accu-org/website-v3/wiki/Prototype-v3#search-engine-optimisation-seo)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
@@ -288,6 +289,8 @@ Install CKEditor
 ----------------
 15 May 2013
 
+Note: CKEditor is not free software.
+
 For easy editing we install [CKEditor](http://drupal.org/project/ckeditor). Download the [full CKEditor package as .tar.gz](http://ckeditor.com/download) and save it in a temporary location.
 
 ```Bash
@@ -312,9 +315,64 @@ Now CKEditor is ready to use.
 
 Install CKFinder
 ----------------
-15 May 2013
+21 May 2013
 
-Defer until need has become more clear.
+Note: CKFinder is not free software.
+
+See `./sites/all/modules/ckeditor/README.txt`, section Installing CKFinder for installation instructions.
+
+Download the [CKFinder package as .tar.gz](http://cksource.com/ckfinder/download) and save it in a temporary location. Place `ckfinder_php_2.3.1.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor` and extract its contents.
+
+```Bash
+$ cd /home/accuorg/dev_html/sites/all/modules/ckeditor
+$ tar xzvf ckfinder_php_2.3.1.tar.gz
+```
+
+Via People, Permissions, grant roles `CKFinder access`and press `Save Permissions`.
+
+In ckfinder/config.php) remove the CheckAuthentication() function and add `require_once '../../../../includes/filemanager.config.php';` straight below the line with `$baseDir = resolveUrl($baseUrl);`.
+
+In the Drupal settings file (sites/default/settings.php) uncomment the `$base_url` variable and set the base URL of your website (without the trailing slash) and uncomment the `$cookie_domain` variable and set the domain name of your website.
+
+Via Configuration, Content authoring, CKEditor, change the Advanced and Full profiles to use CKFinder: File browser settings, enable `CKFinder` from the `File browser type (Link dialog window) ` dropdown box.
+
+I also experience the problem [CKfinder doesn't see other folders ](http://ckeditor.com/forums/Support/CKfinder-doesnt-see-other-folders) and haven't found a solution yet.
+
+
+Install elFinder
+----------------
+21 May 2013
+
+The CKEDitor and its companion CKFinder are not free software. Alternatives to CKFinder are for example [IMCE](http://drupal.org/project/imce) and [elFinder file manager](http://drupal.org/project/elfinder).
+
+Let's (also) try elFinder.
+
+```Bash
+$ drush pm-download elfinder
+Project elfinder (7.x-0.8) downloaded to                             [success]
+/home/accuorg/dev_html/sites/all/modules/elfinder.
+Project elfinder contains 3 modules: elfinder_ffsel, elfinder_bueditor, elfinder.
+```
+
+See ./sites/all/modules/elfinder/README.txt.
+
+Download `elfinder-1.2.tar.gz` from `http://sourceforge.net/projects/elfinder/files/`
+
+```
+$ md ./sites/all/libraries
+$ # copy elfinder-1.2.tar.gz to ./sites/all/libraries
+$ cd ./sites/all/libraries
+$ tar xzvf elfinder-1.2.tar.gz
+$ mv elfinder-1.2 elfinder
+```
+
+Via Modules, section User interface, select elFinder and press `Save Configuration`. Then on Modules, section User interface, CKEditor, press `Help` and open the `Readme` for further instructions where to locate the CKEditor files from the full download above.
+
+Via Modules, section User interface, elFinder, click Permissions to add 'use file manager' permission to users who will be able to use elFinder.
+
+Via Configuration, Content authoring, CKEditor, change the Advanced and Full profiles to use elFinder: File browser settings, enable `elFinder` from the `File browser type (Link dialog window) ` dropdown box.
+
+Note File Upload is via Content, Files.
 
 
 Change Text Format order
