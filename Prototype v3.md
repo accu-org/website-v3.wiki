@@ -270,7 +270,7 @@ Download r4032login module:
 
 ```Bash
 $ drush pm-download r4032login
-Project r4032login (7.x-1.5) downloaded to /home/accuorg/dev_html/sites/all/modules/r4032login.         [success]
+Project r4032login (7.x-1.5) downloaded to ./sites/all/modules/r4032login.         [success]
 ```
 
 On the Modules, Other section, select `Advanced help` and press `Save Configuration`.
@@ -295,14 +295,14 @@ For easy editing we install [CKEditor](http://drupal.org/project/ckeditor). Down
 
 ```Bash
 $ drush pm-download ckeditor
-Project ckeditor (7.x-1.13) downloaded to /home/accuorg/dev_html/sites/all/modules/ckeditor.          [success]
+Project ckeditor (7.x-1.13) downloaded to ./sites/all/modules/ckeditor.          [success]
 ```
 Via Modules, section User interface, select CKEditor and press `Save Configuration`. Then on Modules, section User interface, CKEditor, press `Help` and open the `Readme` for further instructions where to locate the CKEditor files from the full download above.
 
-Place `ckeditor_4.1.1_full.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor` and extract its contents.
+Place `ckeditor_4.1.1_full.tar.gz` in `./sites/all/modules/ckeditor` and extract its contents.
 
 ```Bash
-$ cd /home/accuorg/dev_html/sites/all/modules/ckeditor
+$ cd ./sites/all/modules/ckeditor
 $ tar xzvf ckeditor_4.1.1_full.tar.gz
 ```
 
@@ -321,10 +321,10 @@ Note: CKFinder is not free software.
 
 See `./sites/all/modules/ckeditor/README.txt`, section Installing CKFinder for installation instructions.
 
-Download the [CKFinder package as .tar.gz](http://cksource.com/ckfinder/download) and save it in a temporary location. Place `ckfinder_php_2.3.1.tar.gz` in `/home/accuorg/dev_html/sites/all/modules/ckeditor` and extract its contents.
+Download the [CKFinder package as .tar.gz](http://cksource.com/ckfinder/download) and save it in a temporary location. Place `ckfinder_php_2.3.1.tar.gz` in `./sites/all/modules/ckeditor` and extract its contents.
 
 ```Bash
-$ cd /home/accuorg/dev_html/sites/all/modules/ckeditor
+$ cd ./sites/all/modules/ckeditor
 $ tar xzvf ckfinder_php_2.3.1.tar.gz
 ```
 
@@ -350,7 +350,7 @@ Let's (also) try elFinder.
 ```Bash
 $ drush pm-download elfinder
 Project elfinder (7.x-0.8) downloaded to                             [success]
-/home/accuorg/dev_html/sites/all/modules/elfinder.
+./sites/all/modules/elfinder.
 Project elfinder contains 3 modules: elfinder_ffsel, elfinder_bueditor, elfinder.
 ```
 
