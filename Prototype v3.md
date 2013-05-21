@@ -388,9 +388,9 @@ Create and Embed Google Calendar
 --------------------------------
 21 May 2013
 
-[Signup for a Google account](https://accounts.google.com/SignUp?continue=http%3A%2F%2Fwww.google.nl%2F&hl=en) to connect to email address webeditor@accu.org.
+[Signup for a Google account](https://accounts.google.com/SignUp?continue=http%3A%2F%2Fwww.google.nl%2F&hl=en) to connect to the webeditor email address and [embed on the Calendar page](https://support.google.com/calendar/answer/41207?hl=en).
 
-Add calendars for local groups via `Add by URL` in the Other Calendars dropdown. Via `Calendar Settings` in the ACCU calendar dropdown, set the calendar name to ACCU and click the [Customise the colour, size and other options]() link to create the code to paste into our website:
+Add calendars for local groups via `Add by URL` in the Other Calendars dropdown. Via `Calendar Settings` in the ACCU calendar dropdown, set the calendar name to ACCU and click the [Customise the colour, size and other options](#) link to create the code to paste into our website:
 
 - uncheck Title
 - select Agenda as Default View
