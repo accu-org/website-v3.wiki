@@ -36,6 +36,7 @@ Contents
 * [Install CKFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-ckfinder)
 * [Install elFinder](https://github.com/accu-org/website-v3/wiki/Prototype-v3#install-elfinder)
 * [Change Text Format order](https://github.com/accu-org/website-v3/wiki/Prototype-v3#change-text-format-order)
+* [Create and Embed Google Calendar](https://github.com/accu-org/website-v3/wiki/Prototype-v3#create-and-embed-google-calendar)
 * [Search Engine Optimisation (SEO)](https://github.com/accu-org/website-v3/wiki/Prototype-v3#search-engine-optimisation-seo)
 * [On Security](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-security)
 * [On Backup and restore](https://github.com/accu-org/website-v3/wiki/Prototype-v3#on-backup-and-restore)
@@ -381,6 +382,22 @@ Change Text Format order
 
 Via Configuration, Content Authoring, section Text formats, change text order format to `Full HTML`, `Filtered HTML`, `Plain Text`.
 (http://prototype.accu.org/admin/config/content/formats)
+
+
+Create and Embed Google Calendar
+--------------------------------
+21 May 2013
+
+[Signup for a Google account](https://accounts.google.com/SignUp?continue=http%3A%2F%2Fwww.google.nl%2F&hl=en) to connect to email address webeditor@accu.org.
+
+Add calendars for local groups via `Add by URL` in the Other Calendars dropdown. Via `Calendar Settings` in the ACCU calendar dropdown, set the calendar name to ACCU and click the [Customise the colour, size and other options]() link to create the code to paste into our website:
+
+- uncheck Title
+- select Agenda as Default View
+- make Width 100% (ignore pixels unit)
+- check all Calendars to Display
+
+Copy the generated iframe HTML code into the Calendar webpage.
 
 
 Search Engine Optimisation (SEO)
