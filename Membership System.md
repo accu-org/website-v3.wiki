@@ -1,0 +1,35 @@
+# Existing behaviour
+
+* Subscription
+* Expiration
+* Renewal
+* Receipts
+* Admin by Membership Secretary
+    * Reports
+        * Journal Numbers
+        * Journal Addresses
+        * Member counts
+        * Donation status
+        * Notification of each payment
+    * Crud for member's info
+        * Find by member id
+        * Find by member surname
+    * Crud for automated message text
+    * Crud for subscription types 
+
+# Improvement Ideas
+
+* Admin by Membership Secretary
+    * Better entry for standing order payments
+        * Not error-prone editing of several fields
+        * Generate a receipt automatically
+    * Know how membership has changed with time
+        * e.g. (though there are probably other, better ways)
+            * Record all payments made, not only the last
+            * When members are deleted, we remove their personal info but retain an anonymized record of membership
+    
+    * Grab a CSV for a member's mailing info, so I can print a mailing label
+* Have staff of corporate members with separate credentials
+* Permit joint/group membership (a generalization of corporate?)
+* Permit credit-card payments of ad-hoc amounts
+* Let users see all receipts, not just their last
