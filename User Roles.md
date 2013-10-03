@@ -54,7 +54,7 @@ From the above list we extract the following Drupal roles that hopefully is dive
 * authenticated user - authenticated visitor (non-member, standard Drupal role)
 * member - authenticated visitor (member of ACCU)
 * editor - editor in chief
-* conference editor - eitor of conference information
+* conference editor - editor of conference information
 * journal editor - editor of C Vu or Overload journal information
 * review editor - editor of book review information
 * study group editor - editor of online study group information
