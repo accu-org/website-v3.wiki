@@ -3,6 +3,7 @@
 * Subscription
     * ![Profile screen for an authenticated user, non-member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/authenticated_user_profile.png)
     * ![Subscription overview screen for an authenticated user, non-member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/authenticated_user_subscription_tab.png)
+    * ![Subscription screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/subscription_screen.png)
 * Expiration
 * Renewal
 * Receipts
