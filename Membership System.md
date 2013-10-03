@@ -7,9 +7,19 @@
         * Subscription types are Full, Full Concession, Basic, Basic Concession and Corporate
         * "The ISDF fee helps UK Standards work through a fund to provide financial assistance to technical experts from the ACCU attending standardisation meetings."
         * "Voluntary donation to a fund that provides free subscriptions to those who are unable to pay through personal financial hardship or national currency restrictions (largely those in Eastern Europe and developing countries)"
+    * The system sends an email to the user after successful subscription (text set by membership admin)
+    * Worldpay sends an email to worldpay@accu.org with details of the transaction
+    * The new user's expiration date is set to the <end of the current month> + 1 year
 * Expiration
+    * At six and three weeks to the expiration date, and if still not renewed, on the expiry date the system sends the user a reminder email (text set by membership admin).
+    * On expiry the user moves to an internal 'grace' state, and stays there for some time (a month?)
+    * When they leave the internal 'grace' state, they go to 'lapsed'.
+    * After some time (another couple of months), the system removes their membership info altogether (losing details of their membership number and past payments)
 * Renewal
+    * The user can renew during the last couple of months (ish?) of their membership. The renewal screen is very similar to the subscription screen, but is prepopulated
 * Receipts
+    * The member's profile has a link to a receipt: ![Subscription overview screen for a member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/member_subscription_tab.png)
+    * The receipt: ![Receipt](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/receipt.png)
 * Admin by Membership Secretary
     * Reports
         * Journal Numbers
