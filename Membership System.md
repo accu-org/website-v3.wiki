@@ -4,6 +4,9 @@
     * ![Profile screen for an authenticated user, non-member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/authenticated_user_profile.png)
     * ![Subscription overview screen for an authenticated user, non-member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/authenticated_user_subscription_tab.png)
     * ![Subscription screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/subscription_screen.png)
+        * Subscription types are Full, Full Concession, Basic, Basic Concession and Corporate
+        * "The ISDF fee helps UK Standards work through a fund to provide financial assistance to technical experts from the ACCU attending standardisation meetings."
+        * "Voluntary donation to a fund that provides free subscriptions to those who are unable to pay through personal financial hardship or national currency restrictions (largely those in Eastern Europe and developing countries)"
 * Expiration
 * Renewal
 * Receipts
