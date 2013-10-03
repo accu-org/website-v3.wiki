@@ -11,9 +11,10 @@
     * Worldpay sends an email to worldpay@accu.org with details of the transaction
     * The new user's expiration date is set to the <end of the current month> + 1 year
 * Expiration
-    * At six and three weeks to the expiration date, and if still not renewed, on the expiry date the system sends the user a reminder email (text set by membership admin).
+    * At six and three weeks to the expiration date, and if still not renewed, on the expiry date the system sends the user a reminder email (text set by membership admin)
     * On expiry the user moves to an internal 'grace' state, and stays there for some time (a month?)
-    * When they leave the internal 'grace' state, they go to 'lapsed'.
+    * When they leave the internal 'grace' state, they go to 'lapsed'
+    * I don't think there's any behavioural difference between the members who are in grace or are lapsed
     * After some time (another couple of months), the system removes their membership info altogether (losing details of their membership number and past payments)
 * Renewal
     * The user can renew during the last couple of months (ish?) of their membership. The renewal screen is very similar to the subscription screen, but is prepopulated
