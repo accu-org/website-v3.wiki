@@ -15,7 +15,8 @@
         * Find by member id
         * Find by member surname
     * Crud for automated message text
-    * Crud for subscription types 
+    * Crud for subscription types
+* Management of mailing lists
 
 # Improvement Ideas
 
