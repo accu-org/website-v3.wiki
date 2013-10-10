@@ -35,6 +35,8 @@
             * Add Group/User which takes you to a form: ![New user form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/new_user.png)
             * Edit action icons which take you to an edit page: ![User edit form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/edit_user.png)
     * Reports:
+        The website report tab has only 3 features that I currently use: the Manage Members/Manage Subs screen, the Mailing Labels for Journals report and the Journal Count report.
+        ![Reports screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/reports.png)
         * Journal Numbers
         * Journal Addresses
         * Member counts
