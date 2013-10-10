@@ -18,11 +18,23 @@
     * After some time (another couple of months), the system removes their membership info altogether (losing details of their membership number and past payments)
 * Renewal
     * The user can renew during the last couple of months (ish?) of their membership. The renewal screen is very similar to the subscription screen, but is prepopulated
+    * On successful payment:
+        * the user's expiration date has one year added to it
+        * worldpay sends an email to worldpay@accu.org with details of the transaction
+        * the payment is recorded
+        * details of the previous payment are lost
+        * a receipt will show details of the most recent payment 
 * Receipts
     * The member's profile has a link to a receipt: ![Subscription overview screen for a member](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/member_subscription_tab.png)
     * The receipt: ![Receipt](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/receipt.png)
 * Admin by Membership Secretary
-    * Reports
+    * Users and Groups
+        * ![User and Group Page](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/user_and_group_admin.png)
+        * 3 highlighted areas are all I've ever used:
+            * Search by username, which populates the list
+            * Add Group/User which takes you to a form: ![New user form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/new_user.png)
+            * Edit action icons which take you to an edit page: ![User edit form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/edit_user.png)
+    * Reports:
         * Journal Numbers
         * Journal Addresses
         * Member counts
