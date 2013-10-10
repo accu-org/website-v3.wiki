@@ -37,12 +37,14 @@
     * Reports:
         The website report tab has only 3 features that I currently use: the Manage Members/Manage Subs screen, the Mailing Labels for Journals report and the Journal Count report.
         ![Reports screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/reports.png)
-        * Journal Numbers
-        * Journal Addresses
+        * Journal Count
+             No screenshot as it's broken at the moment. It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
+        * Mailing Labels for Journals
+             Produces a .csv for download.
         * Member counts
         * Donation status
         * Notification of each payment
-    * Crud for member's info
+    * Manage Members/Manage Subs/Crud for member's info
         * Find by member id
         * Find by member surname
     * Crud for automated message text
