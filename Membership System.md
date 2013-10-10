@@ -34,12 +34,12 @@
             * Search by username, which populates the list
             * Add Group/User which takes you to a form: ![New user form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/new_user.png)
             * Edit action icons which take you to an edit page: ![User edit form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/edit_user.png)
-    * Reports:
+    * Reports:  
         The website report tab has only 3 features that I currently use: the Manage Members/Manage Subs screen, the Mailing Labels for Journals report and the Journal Count report.
         ![Reports screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/reports.png)
-        * Journal Count
+        * Journal Count  
              No screenshot as it's broken at the moment. It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
-        * Mailing Labels for Journals
+        * Mailing Labels for Journals  
              Produces a .csv for download.
         * Member counts
         * Donation status
