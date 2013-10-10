@@ -9,7 +9,7 @@
         * "Voluntary donation to a fund that provides free subscriptions to those who are unable to pay through personal financial hardship or national currency restrictions (largely those in Eastern Europe and developing countries)"
     * The system sends an email to the user after successful subscription (text set by membership admin)
     * Worldpay sends an email to worldpay@accu.org with details of the transaction
-    * The new user's expiration date is set to the <end of the current month> + 1 year
+    * The new user's expiration date is set to the `<end of the current month> + 1 year`
 * Expiration
     * At six and three weeks to the expiration date, and if still not renewed, on the expiry date the system sends the user a reminder email (text set by membership admin)
     * On expiry the user moves to an internal 'grace' state, and stays there for some time (a month?)
