@@ -40,11 +40,56 @@
         * Journal Count  
              No screenshot as it's broken at the moment. It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
         * Mailing Labels for Journals  
-             Produces a .csv for download of format: 
-`"FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"`  
-`"ACCU","Membership No 00000i expires 31/12/2014","Any N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdon","AA1 1AA","UK","CVu + Overload"``
-        * Member counts
-        * Donation status
+             Produces a .csv for download of format:             
+                    "FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"
+                     "ACCU","Membership No 00000g expires 31/12/2014","Any N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdon","AA1 1AA","UK","CVu + Overload"  
+  
+             * FirstLine is used on the address sheet and is always one of: "ACCU", "ACCU Renewal Reminder" and "ACCU Renewal Due, Last Journal"
+             * PackingInfo is always one of: "CVu", "CVu + Overload" and "5 CVu + 5 Overload" (though there are UI elements that suggest other numbers of journals could be mentioned here, I don't think they've ever worked - it could be handy though).
+             * ZoneInfo
+                    * For corporates, is always one of: "Corporate", "CorporateOS" (OS means "overseas")
+                    * For the rest, it's always one of: "UK","EU","Non EU","USA","Canada","Rest of Europe","Rest of World"
+                    * I'll need to check with the distributor, but I think this could be changed to be one of "UK", "Overseas", "Corporate UK" and "Corporate Overseas"
+        * Member counts  
+             A cronjob runs SQL on the 5th of each month and sends the result to accumembership@accu.org. The result looks like:  
+  
+                     xar_desc        COUNT(*)  
+                     Full Membership 595  
+                     Full Membership, Concession     19  
+                     Basic Membership        40  
+                     Basic Membership, Concession    4  
+                     Gratis  18  
+                     Honorary        22  
+                     Complimentary   39  
+                     Corporate       23  
+                     Link to Corporate       1  
+                     Link to Joint   1  
+                     Electronic      1
+        * Donation status  
+              A cronjob runs SQL on the 5th of each month and sends a report to accumembership@accu.org. The results look like:  
+  
+                     current_isdfs   current_donated current_donors  
+                     45      649     57  
+                     all_isdfs       all_donated     all_donors  
+                     47      719     62  
+                     year    month   isdfs   donated donors  
+                     2005    9       1       0       0  
+                     2005    11      1       0       0  
+                     2012    4       1       0       0  
+                     2012    7       0       15      2  
+                     2012    8       2       55      3  
+                     2012    10      4       3       1  
+                     2012    11      1       15      2  
+                     2012    12      1       10      2  
+                     2013    1       3       95      7  
+                     2013    2       4       85      4  
+                     2013    3       3       99      5  
+                     2013    4       3       26      4  
+                     2013    5       4       10      1  
+                     2013    6       2       44      6  
+                     2013    7       5       71      6  
+                     2013    8       9       171     15  
+                     2013    9       3       20      4  
         * Notification of each payment
     * Manage Members/Manage Subs/Crud for member's info
         * Find by member id
