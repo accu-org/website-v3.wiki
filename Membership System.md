@@ -40,7 +40,9 @@
         * Journal Count  
              No screenshot as it's broken at the moment. It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
         * Mailing Labels for Journals  
-             Produces a .csv for download.
+             Produces a .csv for download of format: 
+`"FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"`  
+`"ACCU","Membership No 00000i expires 31/12/2014","Any N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdon","AA1 1AA","UK","CVu + Overload"``
         * Member counts
         * Donation status
         * Notification of each payment
