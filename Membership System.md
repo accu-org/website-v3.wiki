@@ -47,7 +47,7 @@
   
              * FirstLine is used on the address sheet and is always one of: "ACCU", "ACCU Renewal Reminder" and "ACCU Renewal Due, Last Journal", as appropriate
              * PackingInfo is always one of: "CVu", "CVu + Overload" and "5 CVu + 5 Overload" (though there are UI elements that suggest other numbers of journals could be mentioned here, I don't think they've ever worked - it could be handy though).
-             * ZoneInfo
+             * ZoneInfo  
                      * For corporates, is always one of: "Corporate", "CorporateOS" (OS means "overseas")  
                      * For the rest, it's always one of: "UK","EU","Non EU","USA","Canada","Rest of Europe","Rest of World"  
                      * I'll need to check with the distributor, but I think this could be changed to be one of "UK", "Overseas", "Corporate UK" and "Corporate Overseas"
