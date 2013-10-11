@@ -41,7 +41,7 @@
              ![Journal count report](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/journal_count.png)  
              It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
         * Mailing Labels for Journals  
-             Produces a .csv for download of format:  
+             Produces a .csv for download of format (NB the Overload/CVu radio buttons don't work):  
                           "FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"  
                      "ACCU","Membership No 00000g expires 31/12/2014","Andy N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdom","AA1 1AA","UK","CVu + Overload"
   
@@ -117,9 +117,9 @@
         * e.g. (though there are probably other, better ways)
             * Record all payments made, not only the last
             * When members are deleted, we remove their personal info but retain an anonymized record of membership
-    
-    * Grab a CSV for a member's mailing info, so I can print a mailing label
+    * Grab an individual CSV for a member's mailing info, so I can print a mailing label
     * Manage member's username and email on the same screen as their mailing and subscription info
+    * Make CVu/Overload Mailing Label reports work
 * Have staff of corporate members with separate credentials
 * Permit joint/group membership (a generalization of corporate?)
 * Permit credit-card payments of ad-hoc amounts
