@@ -120,6 +120,7 @@
     * Grab an individual CSV for a member's mailing info, so I can print a mailing label
     * Manage member's username and email on the same screen as their mailing and subscription info
     * Make CVu/Overload Mailing Label reports work
+    * A way to announce a journal, to those that don't receive a hard-copy, by email
 * Have staff of corporate members with separate credentials
 * Permit joint/group membership (a generalization of corporate?)
 * Permit credit-card payments of ad-hoc amounts
