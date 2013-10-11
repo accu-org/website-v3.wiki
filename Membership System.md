@@ -98,11 +98,14 @@
         The ringed sections are what I use:  
             * Find by member id and Find by member surname  
               Both lead to a CRUD screen for member info: ![Member edit form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/member_edit.png)
-            * Add Members
-            * Manage Subscriptions
+            * Add Members  
+              ![Add member screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/add_member.png)
+            * Manage Subscriptions  
+              ![Manage subscriptions screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/manage_subscriptions.png)
             * Modify Config  
               ![Modify config screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/modify_config.png)
-* Management of mailing lists
+* Management of mailing lists  
+    Once per day, the system updates the accu-members mailman list so that it consists of only those members that have currently got the 'Receive Membership Emails?' option selected. It might even do the same for the accu-announce list based on the 'Receive Announcement Emails?' option, but I'm not sure.
 
 # Improvement Ideas
 
