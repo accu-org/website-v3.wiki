@@ -38,13 +38,14 @@
         The website report tab has only 3 features that I currently use: the Manage Members/Manage Subs screen, the Mailing Labels for Journals report and the Journal Count report.
         ![Reports screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/reports.png)
         * Journal Count  
-             No screenshot as it's broken at the moment. It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
+             ![Journal count report](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/journal_count.png)  
+             It basically calculates the number of CVus needed as `number of individual members + 5 * number of corporates + the extras requested (always 30)`. The number of Overloads is effectively `number of CVus - number of Basic members`.
         * Mailing Labels for Journals  
-             Produces a .csv for download of format:             
-                    "FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"
-                     "ACCU","Membership No 00000g expires 31/12/2014","Any N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdon","AA1 1AA","UK","CVu + Overload"  
+             Produces a .csv for download of format:  
+                          "FirstLine","SecondLine","forename1","surname1","address1","address2","address3","town","county","country","postcode","Zone Name","PackingInfo"  
+                     "ACCU","Membership No 00000g expires 31/12/2014","Andy N","Other","12 Acacia Ave","","","BRISTOL","","United Kingdom","AA1 1AA","UK","CVu + Overload"
   
-             * FirstLine is used on the address sheet and is always one of: "ACCU", "ACCU Renewal Reminder" and "ACCU Renewal Due, Last Journal"
+             * FirstLine is used on the address sheet and is always one of: "ACCU", "ACCU Renewal Reminder" and "ACCU Renewal Due, Last Journal", as appropriate
              * PackingInfo is always one of: "CVu", "CVu + Overload" and "5 CVu + 5 Overload" (though there are UI elements that suggest other numbers of journals could be mentioned here, I don't think they've ever worked - it could be handy though).
              * ZoneInfo
                     * For corporates, is always one of: "Corporate", "CorporateOS" (OS means "overseas")
