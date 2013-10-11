@@ -93,11 +93,15 @@
                      2013    9       3       20      4  
         * Notification of each payment  
           ![Worldpay email](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/worldpay_transaction.png)
-    * Manage Members/Manage Subs/Crud for member's info
-        * Find by member id
-        * Find by member surname
-    * Crud for automated message text
-    * Crud for subscription types
+    * Manage Members/Manage Subs/Crud for member's info  
+        ![Manage members screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/manage_members.png)  
+        The ringed sections are what I use:  
+            * Find by member id and Find by member surname  
+              Both lead to a CRUD screen for member info: ![Member edit form](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/member_edit.png)
+            * Add Members
+            * Manage Subscriptions
+            * Modify Config  
+              ![Modify config screen](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/modify_config.png)
 * Management of mailing lists
 
 # Improvement Ideas
