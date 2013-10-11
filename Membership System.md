@@ -92,7 +92,7 @@
                      2013    8       9       171     15  
                      2013    9       3       20      4  
         * Notification of each payment  
-          [!Worldpay email](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/worldpay_transaction.png)
+          ![Worldpay email](https://dl.dropboxusercontent.com/u/166167/ACCU-screenshots/worldpay_transaction.png)
     * Manage Members/Manage Subs/Crud for member's info
         * Find by member id
         * Find by member surname
