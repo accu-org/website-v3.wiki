@@ -126,3 +126,4 @@
 * Permit joint/group membership (a generalization of corporate?)
 * Permit credit-card payments of ad-hoc amounts
 * Let users see all receipts, not just their last
+* When a member expires (or moves out of grace?), remove them from all mailing lists, not just the managed ones. Complication: mailman subscriptions with email addresses different to the one known to the membership system.
