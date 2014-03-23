@@ -127,3 +127,5 @@
 * Permit credit-card payments of ad-hoc amounts
 * Let users see all receipts, not just their last
 * When a member expires (or moves out of grace?), remove them from all mailing lists, not just the managed ones. Complication: mailman subscriptions with email addresses different to the one known to the membership system.
+* Allow members to specify an e-mail address for e-mail list *accu-members@accu.org* separately from the e-mail address for their account. See message [[Accu-website] Fwd: [Accu-members] EMail address for accu-members](http://lists.accu.org/mailman/private/accu-website/2014-February/000071.html).
+
