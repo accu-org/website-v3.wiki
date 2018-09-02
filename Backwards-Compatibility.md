@@ -2,7 +2,7 @@ With a new website, it is difficult to keep existing external links working that
 
 Contents
 --------
-* [Existing links into the website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#existing-links -into-the-website)
+* [Existing links into the website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#existing-links-into-the-website)
 * [Initial redirect of all journal  articles](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#initial-redirect-of-all-journal-articles)
 * [Old articles on the new website](https://github.com/accu-org/website-v3/wiki/Backwards-Compatibility#old-articles-on-the-new-website)
 
@@ -70,7 +70,7 @@ Examples of frequently viewed articles over the last year:
 * [journals/1326](http://accu.org/index.php/journals/1326) - Chris Main. C++ Unit Test Frameworks. April 2007.
 * [journals/389](http://accu.org/index.php/journals/389) -  Pete Goodliffe. STL-style Circular Buffers By Example. August 2002.
 * [journals/236](http://accu.org/index.php/journals/236) - Tony Barrett-Powell. Handling Exceptions in finally. August 2004.
-* [journals/227](http://accu.org/index.php/journals/227) - Mikael Kilpel‰inen. Lvalues and Rvalues. June 2004.
+* [journals/227](http://accu.org/index.php/journals/227) - Mikael Kilpel√§inen. Lvalues and Rvalues. June 2004.
 * [journals/1527](http://accu.org/index.php/journals/1527) - Roel Vanhout. Iterators and Memberspaces. December 2008.
 * [journals/409](http://accu.org/index.php/journals/409) - Andrei Iltchenko. The C++ Template Argument Deduction. April 2002.
 
